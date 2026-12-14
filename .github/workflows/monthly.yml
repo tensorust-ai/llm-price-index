@@ -1,0 +1,57 @@
+name: monthly release
+on:
+  schedule:
+    - cron: "0 6 2 * *"   # 06:00 UTC on the 2nd: the previous month is complete
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: Mattbusel/llm-prices
+          path: llm-prices
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install huggingface_hub kaggle
+      - name: extract
+        env:
+          LLM_PRICES_PRO_KEY: ${{ secrets.LLM_PRICES_PRO_KEY }}
+        run: python scripts/extract.py llm-prices
+      - run: python build.py
+      - name: commit
+        run: |
+          git config user.name "tensorust-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A raw data docs README.md
+          git diff --cached --quiet && exit 0
+          V=$(python -c "import json;print(json.load(open('data/index.json'))['version'])")
+          git commit -m "LLM Price Index $V"
+          git tag "v$V" || true
+          git push --follow-tags
+      - name: hugging face
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          python - <<'PY'
+          import json, os
+          from huggingface_hub import HfApi
+          v = json.load(open("data/index.json"))["version"]
+          api = HfApi(token=os.environ["HF_TOKEN"])
+          api.upload_folder(repo_id="tensorust/llm-price-index", repo_type="dataset", folder_path=".", allow_patterns=["README.md", "build.py", "data/*", "raw/**", "scripts/*.py"], commit_message=f"LLM Price Index {v}")
+          api.create_tag("tensorust/llm-price-index", repo_type="dataset", tag=f"v{v}", exist_ok=True)
+          PY
+      - name: kaggle
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+        run: |
+          mkdir -p kg && cp data/*.csv data/index.json kg/
+          python -c "import json;d=json.load(open('data/index.json'));json.dump({'id':'tensorust/llm-price-index','title':'LLM Price Index: API prices per 1M tokens','licenses':[{'name':'CC-BY-4.0'}]},open('kg/dataset-metadata.json','w'))"
+          V=$(python -c "import json;print(json.load(open('data/index.json'))['version'])")
+          python -m kaggle datasets version -p kg -m "LLM Price Index $V"

@@ -1,5 +1,5 @@
 """Builds the LLM Price Index from raw/ (public, reproducible: `python build.py`, standard library only).
-Outputs data/*.csv, data/index.json and site/price-index.html."""
+Outputs data/*.csv, data/index.json, docs/price-index.html (served at prices.tensorust.com/index) and README.md."""
 import csv, glob, json, math, statistics, sys
 from collections import defaultdict
 from pathlib import Path
@@ -50,7 +50,7 @@ def main():
     with open(DATA / "changes.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["seq", "at", "provider", "model", "kind", "field", "old", "new", "change_pct"])
-        for p in sorted(glob.glob(str(ROOT / "raw" / "pro" / "changes_to_*.jsonl"))):
+        for p in sorted(glob.glob(str(ROOT / "raw" / "pro" / "changes_to_*.jsonl")))[-1:]:  # each file holds the whole log to its date
             for line in open(p, encoding="utf-8"):
                 e = json.loads(line); nchanges += 1
                 j = lambda v: "" if v is None else (json.dumps(v) if isinstance(v, (dict, list)) else v)
@@ -106,7 +106,9 @@ def main():
                "models_in_last_observation": len(obs[dates[-1]][1])}
     json.dump(summary, open(DATA / "index.json", "w", encoding="utf-8"), indent=1)
     import render
-    render.page(summary, ROOT / "site" / "price-index.html", PRODUCT)
+    render.page(summary, ROOT / "docs" / "price-index.html", PRODUCT)
+    import card
+    card.main()
     print(f"{len(dates)} observations {dates[0]}..{dates[-1]}, {nchanges} change events, {len(moves)} provider moves")
     for t in TIERS:
         s = [x for x in series if x["tier"] == t]
