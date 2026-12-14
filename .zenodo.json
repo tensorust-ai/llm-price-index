@@ -1,0 +1,36 @@
+{
+  "upload_type": "dataset",
+  "title": "LLM API Price Index: versioned LLM API price history and a monthly matched-model price index by capability tier",
+  "description": "<p>Versioned history of LLM API list prices (USD per 1M input and output tokens) across first-party providers and hosts, and a monthly matched-model price index by capability tier (flagship, mid, small), with the method and the build script. A new version is released monthly.</p><p>List prices only: no negotiated discounts, committed-use pricing, regional surcharges or free tiers. Dates between observations are not interpolated.</p><p>Also on Hugging Face: https://huggingface.co/datasets/tensorust/llm-price-index. License: CC BY 4.0.</p><p>Live prices refreshed hourly, price-change history, alerts and a cost optimizer: llm-prices Pro, https://prices.tensorust.com/?utm_source=zenodo&utm_medium=record&channel=zenodo</p>",
+  "creators": [
+    {
+      "name": "Tensorust LLC"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "LLM",
+    "large language models",
+    "API pricing",
+    "price index",
+    "token prices",
+    "AI economics",
+    "inflation",
+    "open data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://huggingface.co/datasets/tensorust/llm-price-index",
+      "relation": "isVariantFormOf",
+      "scheme": "url",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://prices.tensorust.com/?utm_source=zenodo&utm_medium=record&channel=zenodo",
+      "relation": "isSupplementedBy",
+      "scheme": "url",
+      "resource_type": "software"
+    }
+  ]
+}

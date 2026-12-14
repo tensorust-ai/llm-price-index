@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this, please cite it as below."
+type: dataset
+title: "LLM API Price Index: versioned LLM API price history and a monthly matched-model price index by capability tier"
+authors:
+  - name: "Tensorust LLC"
+repository-code: "https://github.com/tensorust-ai/llm-price-index"
+url: "https://github.com/tensorust-ai/llm-price-index/releases/latest"
+license: CC-BY-4.0
+keywords:
+  - "LLM"
+  - "large language models"
+  - "API pricing"
+  - "price index"
+  - "token prices"
+  - "AI economics"
+  - "inflation"
+  - "open data"

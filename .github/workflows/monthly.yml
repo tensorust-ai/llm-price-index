@@ -25,6 +25,8 @@ jobs:
         run: python scripts/extract.py llm-prices
       - run: python build.py
       - name: commit
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "tensorust-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -32,8 +34,11 @@ jobs:
           git diff --cached --quiet && exit 0
           V=$(python -c "import json;print(json.load(open('data/index.json'))['version'])")
           git commit -m "LLM Price Index $V"
-          git tag "v$V" || true
-          git push --follow-tags
+          git push
+          # A published GitHub release (not a bare tag) is what the Zenodo GitHub integration archives: each monthly
+          # version gets its own DOI under the concept DOI in CITATION.cff, with metadata from .zenodo.json.
+          gh release view "v$V" >/dev/null 2>&1 || gh release create "v$V" --target "$(git rev-parse HEAD)" --title "LLM Price Index $V" \
+            --notes "LLM Price Index, version $V: versioned LLM API price history (USD per 1M tokens) and the monthly matched-model price index by capability tier, with method and build script. Also on Hugging Face: https://huggingface.co/datasets/tensorust/llm-price-index"
       - name: hugging face
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
