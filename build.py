@@ -39,7 +39,7 @@ def main():
     dates = list(obs)
     # Long table.
     with open(DATA / "prices_long.csv", "w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f)
+        w = csv.writer(f, lineterminator="\n")
         w.writerow(["date", "source", "provider", "model", "status", "tier", "input_usd_per_mtok", "output_usd_per_mtok", "cache_read_usd_per_mtok", "batch_input_usd_per_mtok", "batch_output_usd_per_mtok", "blended_3to1_usd_per_mtok", "source_url"])
         for d, (src, rows) in obs.items():
             for r in sorted(rows, key=lambda r: (r["provider"], r["model"])):
@@ -48,8 +48,8 @@ def main():
     # Change log (lagged).
     nchanges = 0
     with open(DATA / "changes.csv", "w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f)
-        w.writerow(["seq", "at", "provider", "model", "kind", "field", "old", "new", "change_pct"])
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(["seq", "at", "provider", "model", "kind", "field", "old", "new", "change_pct"], lineterminator="\n")
         for p in sorted(glob.glob(str(ROOT / "raw" / "pro" / "changes_to_*.jsonl")))[-1:]:  # each file holds the whole log to its date
             for line in open(p, encoding="utf-8"):
                 e = json.loads(line); nchanges += 1
@@ -84,7 +84,7 @@ def main():
                            "chained_index": round(level[t], 2)})
             prev[t] = cur
     with open(DATA / "index.csv", "w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=list(series[0])); w.writeheader(); w.writerows(series)
+        w = csv.DictWriter(f, fieldnames=list(series[0]), lineterminator="\n"); w.writeheader(); w.writerows(series)
     # Provider moves: first-party list price changes between consecutive observations.
     moves = []
     for a, b in zip(dates, dates[1:]):
@@ -97,7 +97,7 @@ def main():
                 if isinstance(o, (int, float)) and isinstance(n, (int, float)) and o != n and o > 0:
                     moves.append({"from": a, "to": b, "provider": k[0], "model": k[1], "tier": tier.get(k, ""), "field": fld, "old": o, "new": n, "change_pct": round((n - o) / o * 100, 1)})
     with open(DATA / "provider_moves.csv", "w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=["from", "to", "provider", "model", "tier", "field", "old", "new", "change_pct"]); w.writeheader(); w.writerows(moves)
+        w = csv.DictWriter(f, fieldnames=["from", "to", "provider", "model", "tier", "field", "old", "new", "change_pct"], lineterminator="\n"); w.writeheader(); w.writerows(moves)
     # Monthly table: last observation of each month.
     monthly = {}
     for s in series: monthly[(s["date"][:7], s["tier"])] = s

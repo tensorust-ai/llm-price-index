@@ -38,7 +38,7 @@ def main():
                 seen.add((m["provider"], m["model"]))
     (ROOT / "data").mkdir(exist_ok=True)
     with open(ROOT / "data" / "tiers.csv", "w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f); w.writerow(["provider", "model", "tier", "rule"])
+        w = csv.writer(f, lineterminator="\n"); w.writerow(["provider", "model", "tier", "rule"])
         for p, m in sorted(seen):
             w.writerow([p, m, *tier(p, m)])
     return seen

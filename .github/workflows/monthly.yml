@@ -18,7 +18,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install huggingface_hub kaggle
+      - run: pip install huggingface_hub "kaggle==2.2.5" six
       - name: extract
         env:
           LLM_PRICES_PRO_KEY: ${{ secrets.LLM_PRICES_PRO_KEY }}
