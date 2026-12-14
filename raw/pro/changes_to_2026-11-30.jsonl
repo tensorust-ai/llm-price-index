@@ -1,0 +1,662 @@
+{"seq": 1, "at": "2026-11-15T04:22:46.000Z", "provider": "mistral", "model": "mistral-large-4", "kind": "added", "new": {"input": 0.7, "output": 2.1, "cache_read": 0.07}}
+{"seq": 2, "at": "2026-11-15T04:22:46.000Z", "provider": "mistral", "model": "mistral-small-2603", "kind": "added", "new": {"input": 0.15, "output": 0.6, "cache_read": null}}
+{"seq": 3, "at": "2026-11-15T04:22:46.000Z", "provider": "mistral", "model": "ministral-14b-2512", "kind": "added", "new": {"input": 0.2, "output": 0.2, "cache_read": null}}
+{"seq": 4, "at": "2026-11-15T04:22:46.000Z", "provider": "mistral", "model": "ministral-8b-2512", "kind": "added", "new": {"input": 0.15, "output": 0.15, "cache_read": null}}
+{"seq": 5, "at": "2026-11-15T04:22:46.000Z", "provider": "mistral", "model": "ministral-3b-2512", "kind": "added", "new": {"input": 0.1, "output": 0.1, "cache_read": null}}
+{"seq": 6, "at": "2026-11-15T04:22:46.000Z", "provider": "mistral", "model": "codestral-2508", "kind": "added", "new": {"input": 0.3, "output": 0.9, "cache_read": null}}
+{"seq": 7, "at": "2026-11-15T04:22:46.000Z", "provider": "mistral", "model": "zai-glm-5-3", "kind": "added", "new": {"input": 1.4, "output": 4.4, "cache_read": 0.14}}
+{"seq": 8, "at": "2026-11-15T04:22:46.000Z", "provider": "mistral", "model": "zai-glm-5-3-flash", "kind": "added", "new": {"input": 0.15, "output": 0.5, "cache_read": 0.03}}
+{"seq": 9, "at": "2026-11-15T04:22:46.000Z", "provider": "mistral", "model": "deepseek-v4-1-flash-1017", "kind": "added", "new": {"input": 0.3, "output": 1.2, "cache_read": 0.007}}
+{"seq": 10, "at": "2026-11-15T04:22:46.000Z", "provider": "mistral", "model": "mistral-embed-2312", "kind": "added", "new": {"input": 0.1, "output": null, "cache_read": null}}
+{"seq": 11, "at": "2026-11-15T04:22:46.000Z", "provider": "mistral", "model": "codestral-embed-2505", "kind": "added", "new": {"input": 0.15, "output": null, "cache_read": null}}
+{"seq": 12, "at": "2026-11-15T04:22:46.000Z", "provider": "xai", "model": "grok-4.7", "kind": "added", "new": {"input": 2, "output": 6, "cache_read": 0.5}}
+{"seq": 13, "at": "2026-11-15T04:22:46.000Z", "provider": "xai", "model": "grok-4.6", "kind": "added", "new": {"input": 2, "output": 6, "cache_read": 0.5}}
+{"seq": 14, "at": "2026-11-15T04:22:46.000Z", "provider": "xai", "model": "grok-4.5", "kind": "added", "new": {"input": 2, "output": 6, "cache_read": 0.3}}
+{"seq": 15, "at": "2026-11-15T04:22:46.000Z", "provider": "xai", "model": "grok-4.3", "kind": "added", "new": {"input": 1.25, "output": 2.5, "cache_read": 0.2}}
+{"seq": 16, "at": "2026-11-15T04:22:46.000Z", "provider": "xai", "model": "grok-4.20-0309-reasoning", "kind": "added", "new": {"input": 1.25, "output": 2.5, "cache_read": 0.2}}
+{"seq": 17, "at": "2026-11-15T04:22:46.000Z", "provider": "xai", "model": "grok-4.20-0309-non-reasoning", "kind": "added", "new": {"input": 1.25, "output": 2.5, "cache_read": 0.2}}
+{"seq": 18, "at": "2026-11-15T04:22:46.000Z", "provider": "xai", "model": "grok-4.20-multi-agent-0309", "kind": "added", "new": {"input": 1.25, "output": 2.5, "cache_read": 0.2}}
+{"seq": 19, "at": "2026-11-15T04:22:46.000Z", "provider": "xai", "model": "grok-build-0.1", "kind": "added", "new": {"input": 1, "output": 2, "cache_read": 0.2}}
+{"seq": 20, "at": "2026-11-15T04:22:46.000Z", "provider": "cohere", "model": "command-r-plus-08-2024", "kind": "added", "new": {"input": 2.5, "output": 10, "cache_read": null}}
+{"seq": 21, "at": "2026-11-15T04:22:46.000Z", "provider": "groq", "model": "openai/gpt-oss-120b", "kind": "added", "new": {"input": 0.15, "output": 0.6, "cache_read": null}}
+{"seq": 22, "at": "2026-11-15T04:22:46.000Z", "provider": "groq", "model": "openai/gpt-oss-20b", "kind": "added", "new": {"input": 0.075, "output": 0.3, "cache_read": null}}
+{"seq": 23, "at": "2026-11-15T04:22:46.000Z", "provider": "groq", "model": "openai/gpt-oss-safeguard-20b", "kind": "added", "new": {"input": 0.075, "output": 0.3, "cache_read": null}}
+{"seq": 24, "at": "2026-11-15T04:22:46.000Z", "provider": "groq", "model": "qwen/qwen3.8-27b", "kind": "added", "new": {"input": 0.8, "output": 4, "cache_read": null}}
+{"seq": 25, "at": "2026-11-15T04:22:46.000Z", "provider": "groq", "model": "meta-llama/llama-prompt-guard-2-22m", "kind": "added", "new": {"input": 0.03, "output": 0.03, "cache_read": null}}
+{"seq": 26, "at": "2026-11-15T04:22:46.000Z", "provider": "groq", "model": "meta-llama/llama-prompt-guard-2-86m", "kind": "added", "new": {"input": 0.04, "output": 0.04, "cache_read": null}}
+{"seq": 27, "at": "2026-11-15T04:22:46.000Z", "provider": "together", "model": "deepseek-ai/DeepSeek-V4-Pro-0813", "kind": "added", "new": {"input": 1.32, "output": 3.96, "cache_read": 0.13}}
+{"seq": 28, "at": "2026-11-15T04:22:46.000Z", "provider": "together", "model": "deepseek-ai/DeepSeek-V4.1-Flash", "kind": "added", "new": {"input": 0.3, "output": 1.2, "cache_read": 0.006}}
+{"seq": 29, "at": "2026-11-15T04:22:46.000Z", "provider": "together", "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017", "kind": "added", "new": {"input": 0.3, "output": 1.2, "cache_read": 0.006}}
+{"seq": 30, "at": "2026-11-15T04:22:46.000Z", "provider": "together", "model": "elorian-labs/glimpse-1.0", "kind": "added", "new": {"input": 0.6, "output": 3, "cache_read": 0.06}}
+{"seq": 31, "at": "2026-11-15T04:22:46.000Z", "provider": "together", "model": "meta-models/Muse-Glimmer-30B", "kind": "added", "new": {"input": 0.35, "output": 1.5, "cache_read": 0.04}}
+{"seq": 32, "at": "2026-11-15T04:22:46.000Z", "provider": "together", "model": "meta-models/Muse-Spark-Open-816B-A42B", "kind": "added", "new": {"input": 1.25, "output": 4.25, "cache_read": 0.15}}
+{"seq": 33, "at": "2026-11-15T04:22:46.000Z", "provider": "together", "model": "MiniMaxAI/MiniMax-M3.1-Flash", "kind": "added", "new": {"input": 0.15, "output": 0.6, "cache_read": 0.015}}
+{"seq": 34, "at": "2026-11-15T04:22:46.000Z", "provider": "together", "model": "moonshotai/Kimi-K3", "kind": "added", "new": {"input": 3, "output": 15, "cache_read": 0.3}}
+{"seq": 35, "at": "2026-11-15T04:22:46.000Z", "provider": "together", "model": "moonshotai/Kimi-K3.1-Pro", "kind": "added", "new": {"input": 2, "output": 10, "cache_read": 0.2}}
+{"seq": 36, "at": "2026-11-15T04:22:46.000Z", "provider": "together", "model": "nvidia/NVIDIA-Nemotron-3.5-Super-VL", "kind": "added", "new": {"input": 0.15, "output": 0.5, "cache_read": 0.02}}
+{"seq": 37, "at": "2026-11-15T04:22:46.000Z", "provider": "together", "model": "openai/gpt-oss-120b", "kind": "added", "new": {"input": 0.15, "output": 0.6, "cache_read": null}}
+{"seq": 38, "at": "2026-11-15T04:22:46.000Z", "provider": "together", "model": "Qwen/Qwen3.5-9B", "kind": "added", "new": {"input": 0.17, "output": 0.25, "cache_read": null}}
+{"seq": 39, "at": "2026-11-15T04:22:46.000Z", "provider": "together", "model": "Qwen/Qwen3.6-Plus", "kind": "added", "new": {"input": 0.5, "output": 3, "cache_read": null}}
+{"seq": 40, "at": "2026-11-15T04:22:46.000Z", "provider": "together", "model": "Qwen/Qwen3.7-Max", "kind": "added", "new": {"input": 2.5, "output": 7.5, "cache_read": 0.5}}
+{"seq": 41, "at": "2026-11-15T04:22:46.000Z", "provider": "together", "model": "Qwen/Qwen3.7-Plus", "kind": "added", "new": {"input": 0.32, "output": 1.28, "cache_read": null}}
+{"seq": 42, "at": "2026-11-15T04:22:46.000Z", "provider": "together", "model": "Qwen/Qwen3.8-Flash", "kind": "added", "new": {"input": 0.15, "output": 0.47, "cache_read": null}}
+{"seq": 43, "at": "2026-11-15T04:22:46.000Z", "provider": "together", "model": "reflection/Beam-1.0-501B-A23B", "kind": "added", "new": {"input": 0.4, "output": 1.2, "cache_read": 0.04}}
+{"seq": 44, "at": "2026-11-15T04:22:46.000Z", "provider": "together", "model": "ricursive-ai/Ripple-65B-Preview", "kind": "added", "new": {"input": 0.2, "output": 0.6, "cache_read": null}}
+{"seq": 45, "at": "2026-11-15T04:22:46.000Z", "provider": "together", "model": "thinkingmachines/Inkling-2-Small", "kind": "added", "new": {"input": 0.3, "output": 1, "cache_read": 0.03}}
+{"seq": 46, "at": "2026-11-15T04:22:46.000Z", "provider": "together", "model": "zai-org/GLM-5.2", "kind": "added", "new": {"input": 1.4, "output": 4.4, "cache_read": 0.26}}
+{"seq": 47, "at": "2026-11-15T04:22:46.000Z", "provider": "together", "model": "zai-org/GLM-5.3", "kind": "added", "new": {"input": 1.4, "output": 4.4, "cache_read": 0.26}}
+{"seq": 48, "at": "2026-11-15T04:22:46.000Z", "provider": "together", "model": "zai-org/GLM-5.3-Flash", "kind": "added", "new": {"input": 0.15, "output": 0.5, "cache_read": 0.03}}
+{"seq": 49, "at": "2026-11-15T04:22:46.000Z", "provider": "fireworks", "model": "accounts/fireworks/models/ember-1", "kind": "added", "new": {"input": 3, "output": 15, "cache_read": 0.3}}
+{"seq": 50, "at": "2026-11-15T04:22:46.000Z", "provider": "fireworks", "model": "accounts/fireworks/models/muse-spark-open", "kind": "added", "new": {"input": 1.25, "output": 4.25, "cache_read": 0.15}}
+{"seq": 51, "at": "2026-11-15T04:22:46.000Z", "provider": "fireworks", "model": "accounts/fireworks/models/kimi-k3p1-pro", "kind": "added", "new": {"input": 2, "output": 10, "cache_read": 0.2}}
+{"seq": 52, "at": "2026-11-15T04:22:46.000Z", "provider": "fireworks", "model": "accounts/fireworks/models/kimi-k3", "kind": "added", "new": {"input": 3, "output": 15, "cache_read": 0.3}}
+{"seq": 53, "at": "2026-11-15T04:22:46.000Z", "provider": "fireworks", "model": "accounts/fireworks/models/deepseek-v4p1-flash", "kind": "added", "new": {"input": 0.3, "output": 1.2, "cache_read": 0.006}}
+{"seq": 54, "at": "2026-11-15T04:22:46.000Z", "provider": "fireworks", "model": "accounts/fireworks/models/deepseek-v4p1-flash-1017", "kind": "added", "new": {"input": 0.3, "output": 1.2, "cache_read": 0.006}}
+{"seq": 55, "at": "2026-11-15T04:22:46.000Z", "provider": "fireworks", "model": "accounts/fireworks/models/glm-5p3-flash", "kind": "added", "new": {"input": 0.15, "output": 0.5, "cache_read": 0.03}}
+{"seq": 56, "at": "2026-11-15T04:22:46.000Z", "provider": "fireworks", "model": "accounts/fireworks/models/ultramarine-1-flash-us", "kind": "added", "new": {"input": 0.15, "output": 0.5, "cache_read": 0.03}}
+{"seq": 57, "at": "2026-11-15T04:22:46.000Z", "provider": "fireworks", "model": "accounts/fireworks/models/glm-5p3", "kind": "added", "new": {"input": 1.4, "output": 4.4, "cache_read": 0.26}}
+{"seq": 58, "at": "2026-11-15T04:22:46.000Z", "provider": "fireworks", "model": "accounts/fireworks/models/qwen3p8-max", "kind": "added", "new": {"input": 2, "output": 6, "cache_read": 0.25}}
+{"seq": 59, "at": "2026-11-15T04:22:46.000Z", "provider": "fireworks", "model": "accounts/fireworks/models/minimax-m3", "kind": "added", "new": {"input": 0.3, "output": 1.2, "cache_read": 0.06}}
+{"seq": 60, "at": "2026-11-15T04:22:46.000Z", "provider": "fireworks", "model": "accounts/fireworks/models/gpt-oss-120b", "kind": "added", "new": {"input": 0.15, "output": 0.6, "cache_read": 0.015}}
+{"seq": 61, "at": "2026-11-15T04:22:46.000Z", "provider": "fireworks", "model": "accounts/fireworks/models/nemotron-lightning-3p5-30b-a3b", "kind": "added", "new": {"input": 0.05, "output": 0.2, "cache_read": 0.01}}
+{"seq": 62, "at": "2026-11-15T04:22:46.000Z", "provider": "fireworks", "model": "accounts/fireworks/models/nemotron-3-ultra-nvfp4", "kind": "added", "new": {"input": 0.6, "output": 2.4, "cache_read": 0.12}}
+{"seq": 63, "at": "2026-11-15T18:26:53.000Z", "provider": "anthropic", "model": "claude-fable-5-2", "kind": "added", "new": {"input": 8, "output": 40, "cache_read": 0.2}}
+{"seq": 64, "at": "2026-11-15T18:26:53.000Z", "provider": "openai", "model": "gpt-6.1-terra", "kind": "added", "new": {"input": 1, "output": 5, "cache_read": 0.05}}
+{"seq": 65, "at": "2026-11-15T18:26:53.000Z", "provider": "openai", "model": "gpt-6-cyber", "kind": "added", "new": {"input": 20, "output": 100, "cache_read": 2}}
+{"seq": 66, "at": "2026-11-15T18:26:53.000Z", "provider": "openai", "model": "gpt-5.5-cyber-preview", "kind": "added", "new": {"input": 12.5, "output": 75, "cache_read": 1.25}}
+{"seq": 67, "at": "2026-11-15T18:26:53.000Z", "provider": "openai", "model": "gpt-6-rosalind", "kind": "added", "new": {"input": 15, "output": 75, "cache_read": 1.5}}
+{"seq": 68, "at": "2026-11-15T18:26:53.000Z", "provider": "openai", "model": "gpt-rosalind-research", "kind": "added", "new": {"input": 5, "output": 25, "cache_read": 0.5}}
+{"seq": 69, "at": "2026-11-15T18:26:53.000Z", "provider": "openai", "model": "gpt-rosalind-discovery", "kind": "added", "new": {"input": 5, "output": 25, "cache_read": 0.5}}
+{"seq": 70, "at": "2026-11-15T18:26:53.000Z", "provider": "openai", "model": "gpt-6-astra-law", "kind": "added", "new": {"input": 10, "output": 50, "cache_read": 1}}
+{"seq": 71, "at": "2026-11-15T18:26:53.000Z", "provider": "openai", "model": "gpt-4.1-nano", "kind": "changed", "field": "status", "old": "listed", "new": "retired", "change_pct": null}
+{"seq": 72, "at": "2026-11-15T18:26:53.000Z", "provider": "openai", "model": "gpt-4o-2024-05-13", "kind": "changed", "field": "status", "old": "listed", "new": "retired", "change_pct": null}
+{"seq": 73, "at": "2026-11-15T18:26:53.000Z", "provider": "openai", "model": "o1", "kind": "changed", "field": "status", "old": "listed", "new": "retired", "change_pct": null}
+{"seq": 74, "at": "2026-11-15T18:26:53.000Z", "provider": "openai", "model": "o1-pro", "kind": "changed", "field": "status", "old": "listed", "new": "retired", "change_pct": null}
+{"seq": 75, "at": "2026-11-15T18:26:53.000Z", "provider": "openai", "model": "o4-mini", "kind": "changed", "field": "status", "old": "listed", "new": "retired", "change_pct": null}
+{"seq": 76, "at": "2026-11-15T18:26:53.000Z", "provider": "openai", "model": "o3-mini", "kind": "changed", "field": "status", "old": "listed", "new": "retired", "change_pct": null}
+{"seq": 77, "at": "2026-11-15T18:26:53.000Z", "provider": "openai", "model": "gpt-4-turbo-2024-04-09", "kind": "changed", "field": "status", "old": "listed", "new": "retired", "change_pct": null}
+{"seq": 78, "at": "2026-11-15T18:26:53.000Z", "provider": "openai", "model": "gpt-4-0613", "kind": "changed", "field": "status", "old": "listed", "new": "retired", "change_pct": null}
+{"seq": 79, "at": "2026-11-15T18:26:53.000Z", "provider": "openai", "model": "gpt-3.5-turbo", "kind": "changed", "field": "status", "old": "listed", "new": "retired", "change_pct": null}
+{"seq": 80, "at": "2026-11-15T18:26:53.000Z", "provider": "openai", "model": "gpt-3.5-turbo-0125", "kind": "changed", "field": "status", "old": "listed", "new": "retired", "change_pct": null}
+{"seq": 81, "at": "2026-11-15T18:26:53.000Z", "provider": "openai", "model": "gpt-5.5-cyber", "kind": "changed", "field": "status", "old": "listed", "new": "retired", "change_pct": null}
+{"seq": 82, "at": "2026-11-15T18:26:53.000Z", "provider": "google", "model": "gemini-4-carbon", "kind": "added", "new": {"input": 2, "output": 10, "cache_read": 0.1}}
+{"seq": 83, "at": "2026-11-15T18:26:53.000Z", "provider": "google", "model": "gemini-4-hydrogen", "kind": "added", "new": {"input": 1.5, "output": 7.5, "cache_read": 0.075}}
+{"seq": 84, "at": "2026-11-17T01:44:21.000Z", "provider": "google", "model": "gemini-3.1-pro-preview", "kind": "changed", "field": "other_tiers", "old": {"flex": {"input": 1, "output": 6, "cache_read": 0.2}, "priority": {"input": 3.6, "output": 21.6, "cache_read": 0.36}}, "new": {"flex": {"input": 1, "output": 6, "cache_read": 0.2, "long_context": {"threshold_tokens": 200000, "applies_when": "prompt over 200k tokens", "input": 2, "output": 9, "cache_read": 0.4}}, "priority": {"input": 3.6, "output": 21.6, "cache_read": 0.36, "long_context": {"threshold_tokens": 200000, "applies_when": "prompt over 200k tokens", "input": 7.2, "output": 32.4, "cache_read": 0.72}}}, "change_pct": null}
+{"seq": 85, "at": "2026-11-17T01:44:21.000Z", "provider": "google", "model": "gemini-2.5-pro", "kind": "changed", "field": "other_tiers", "old": {"flex": {"input": 0.625, "output": 5, "cache_read": 0.125}, "priority": {"input": 2.25, "output": 18, "cache_read": 0.225}}, "new": {"flex": {"input": 0.625, "output": 5, "cache_read": 0.125, "long_context": {"threshold_tokens": 200000, "applies_when": "prompt over 200k tokens", "input": 1.25, "output": 7.5, "cache_read": 0.25}}, "priority": {"input": 2.25, "output": 18, "cache_read": 0.225, "long_context": {"threshold_tokens": 200000, "applies_when": "prompt over 200k tokens", "input": 4.5, "output": 27, "cache_read": 0.45}}}, "change_pct": null}
+{"seq": 86, "at": "2026-11-17T04:37:59.000Z", "provider": "mistral", "model": "mistral-large-4", "kind": "changed", "field": "batch_input", "old": null, "new": 0.35, "change_pct": null}
+{"seq": 87, "at": "2026-11-17T04:37:59.000Z", "provider": "mistral", "model": "mistral-large-4", "kind": "changed", "field": "batch_output", "old": null, "new": 1.05, "change_pct": null}
+{"seq": 88, "at": "2026-11-17T04:37:59.000Z", "provider": "mistral", "model": "mistral-large-4", "kind": "changed", "field": "other_tiers", "old": null, "new": {"priority": {"input": 1.225, "output": 3.675, "cache_read": 0.1225}}, "change_pct": null}
+{"seq": 89, "at": "2026-11-17T04:37:59.000Z", "provider": "mistral", "model": "mistral-small-2603", "kind": "changed", "field": "cache_read", "old": null, "new": 0.015, "change_pct": null}
+{"seq": 90, "at": "2026-11-17T04:37:59.000Z", "provider": "mistral", "model": "mistral-small-2603", "kind": "changed", "field": "batch_input", "old": null, "new": 0.075, "change_pct": null}
+{"seq": 91, "at": "2026-11-17T04:37:59.000Z", "provider": "mistral", "model": "mistral-small-2603", "kind": "changed", "field": "batch_output", "old": null, "new": 0.3, "change_pct": null}
+{"seq": 92, "at": "2026-11-17T04:37:59.000Z", "provider": "mistral", "model": "mistral-small-2603", "kind": "changed", "field": "other_tiers", "old": null, "new": {"priority": {"input": 0.2625, "output": 1.05, "cache_read": 0.02625}}, "change_pct": null}
+{"seq": 93, "at": "2026-11-17T04:37:59.000Z", "provider": "mistral", "model": "ministral-14b-2512", "kind": "changed", "field": "cache_read", "old": null, "new": 0.02, "change_pct": null}
+{"seq": 94, "at": "2026-11-17T04:37:59.000Z", "provider": "mistral", "model": "ministral-14b-2512", "kind": "changed", "field": "batch_input", "old": null, "new": 0.1, "change_pct": null}
+{"seq": 95, "at": "2026-11-17T04:37:59.000Z", "provider": "mistral", "model": "ministral-14b-2512", "kind": "changed", "field": "batch_output", "old": null, "new": 0.1, "change_pct": null}
+{"seq": 96, "at": "2026-11-17T04:37:59.000Z", "provider": "mistral", "model": "ministral-14b-2512", "kind": "changed", "field": "other_tiers", "old": null, "new": {"priority": {"input": 0.35, "output": 0.35, "cache_read": 0.035}}, "change_pct": null}
+{"seq": 97, "at": "2026-11-17T04:37:59.000Z", "provider": "mistral", "model": "ministral-8b-2512", "kind": "changed", "field": "cache_read", "old": null, "new": 0.015, "change_pct": null}
+{"seq": 98, "at": "2026-11-17T04:37:59.000Z", "provider": "mistral", "model": "ministral-8b-2512", "kind": "changed", "field": "batch_input", "old": null, "new": 0.075, "change_pct": null}
+{"seq": 99, "at": "2026-11-17T04:37:59.000Z", "provider": "mistral", "model": "ministral-8b-2512", "kind": "changed", "field": "batch_output", "old": null, "new": 0.075, "change_pct": null}
+{"seq": 100, "at": "2026-11-17T04:37:59.000Z", "provider": "mistral", "model": "ministral-8b-2512", "kind": "changed", "field": "other_tiers", "old": null, "new": {"priority": {"input": 0.2625, "output": 0.2625, "cache_read": 0.02625}}, "change_pct": null}
+{"seq": 101, "at": "2026-11-17T04:37:59.000Z", "provider": "mistral", "model": "ministral-3b-2512", "kind": "changed", "field": "cache_read", "old": null, "new": 0.01, "change_pct": null}
+{"seq": 102, "at": "2026-11-17T04:37:59.000Z", "provider": "mistral", "model": "ministral-3b-2512", "kind": "changed", "field": "batch_input", "old": null, "new": 0.05, "change_pct": null}
+{"seq": 103, "at": "2026-11-17T04:37:59.000Z", "provider": "mistral", "model": "ministral-3b-2512", "kind": "changed", "field": "batch_output", "old": null, "new": 0.05, "change_pct": null}
+{"seq": 104, "at": "2026-11-17T04:37:59.000Z", "provider": "mistral", "model": "ministral-3b-2512", "kind": "changed", "field": "other_tiers", "old": null, "new": {"priority": {"input": 0.175, "output": 0.175, "cache_read": 0.0175}}, "change_pct": null}
+{"seq": 105, "at": "2026-11-17T04:37:59.000Z", "provider": "mistral", "model": "codestral-2508", "kind": "changed", "field": "cache_read", "old": null, "new": 0.03, "change_pct": null}
+{"seq": 106, "at": "2026-11-17T04:37:59.000Z", "provider": "mistral", "model": "codestral-2508", "kind": "changed", "field": "batch_input", "old": null, "new": 0.15, "change_pct": null}
+{"seq": 107, "at": "2026-11-17T04:37:59.000Z", "provider": "mistral", "model": "codestral-2508", "kind": "changed", "field": "batch_output", "old": null, "new": 0.45, "change_pct": null}
+{"seq": 108, "at": "2026-11-17T04:37:59.000Z", "provider": "mistral", "model": "codestral-2508", "kind": "changed", "field": "other_tiers", "old": null, "new": {"priority": {"input": 0.525, "output": 1.575, "cache_read": 0.0525}}, "change_pct": null}
+{"seq": 109, "at": "2026-11-17T04:37:59.000Z", "provider": "mistral", "model": "zai-glm-5-3", "kind": "changed", "field": "batch_input", "old": null, "new": 0.7, "change_pct": null}
+{"seq": 110, "at": "2026-11-17T04:37:59.000Z", "provider": "mistral", "model": "zai-glm-5-3", "kind": "changed", "field": "batch_output", "old": null, "new": 2.2, "change_pct": null}
+{"seq": 111, "at": "2026-11-17T04:37:59.000Z", "provider": "mistral", "model": "zai-glm-5-3", "kind": "changed", "field": "other_tiers", "old": null, "new": {"priority": {"input": 2.45, "output": 7.7, "cache_read": 0.245}}, "change_pct": null}
+{"seq": 112, "at": "2026-11-17T04:37:59.000Z", "provider": "mistral", "model": "zai-glm-5-3-flash", "kind": "changed", "field": "batch_input", "old": null, "new": 0.075, "change_pct": null}
+{"seq": 113, "at": "2026-11-17T04:37:59.000Z", "provider": "mistral", "model": "zai-glm-5-3-flash", "kind": "changed", "field": "batch_output", "old": null, "new": 0.25, "change_pct": null}
+{"seq": 114, "at": "2026-11-17T04:37:59.000Z", "provider": "mistral", "model": "zai-glm-5-3-flash", "kind": "changed", "field": "other_tiers", "old": null, "new": {"priority": {"input": 0.2625, "output": 0.875, "cache_read": 0.0525}}, "change_pct": null}
+{"seq": 115, "at": "2026-11-17T04:37:59.000Z", "provider": "mistral", "model": "deepseek-v4-1-flash-1017", "kind": "changed", "field": "batch_input", "old": null, "new": 0.15, "change_pct": null}
+{"seq": 116, "at": "2026-11-17T04:37:59.000Z", "provider": "mistral", "model": "deepseek-v4-1-flash-1017", "kind": "changed", "field": "batch_output", "old": null, "new": 0.6, "change_pct": null}
+{"seq": 117, "at": "2026-11-17T04:37:59.000Z", "provider": "mistral", "model": "deepseek-v4-1-flash-1017", "kind": "changed", "field": "other_tiers", "old": null, "new": {"priority": {"input": 0.525, "output": 2.1, "cache_read": 0.01225}}, "change_pct": null}
+{"seq": 118, "at": "2026-11-17T04:37:59.000Z", "provider": "mistral", "model": "mistral-embed-2312", "kind": "changed", "field": "cache_read", "old": null, "new": 0.01, "change_pct": null}
+{"seq": 119, "at": "2026-11-17T04:37:59.000Z", "provider": "mistral", "model": "mistral-embed-2312", "kind": "changed", "field": "batch_input", "old": null, "new": 0.05, "change_pct": null}
+{"seq": 120, "at": "2026-11-17T04:37:59.000Z", "provider": "mistral", "model": "mistral-embed-2312", "kind": "changed", "field": "other_tiers", "old": null, "new": {"priority": {"input": 0.175, "output": null, "cache_read": 0.0175}}, "change_pct": null}
+{"seq": 121, "at": "2026-11-17T04:37:59.000Z", "provider": "mistral", "model": "codestral-embed-2505", "kind": "changed", "field": "cache_read", "old": null, "new": 0.015, "change_pct": null}
+{"seq": 122, "at": "2026-11-17T04:37:59.000Z", "provider": "mistral", "model": "codestral-embed-2505", "kind": "changed", "field": "batch_input", "old": null, "new": 0.075, "change_pct": null}
+{"seq": 123, "at": "2026-11-17T04:37:59.000Z", "provider": "mistral", "model": "codestral-embed-2505", "kind": "changed", "field": "other_tiers", "old": null, "new": {"priority": {"input": 0.2625, "output": null, "cache_read": 0.02625}}, "change_pct": null}
+{"seq": 124, "at": "2026-11-17T04:37:59.000Z", "provider": "xai", "model": "grok-4.7", "kind": "changed", "field": "other_tiers", "old": null, "new": {"priority": {"input": 4, "output": 12, "cache_read": 1, "long_context": {"threshold_tokens": 199999, "applies_when": "prompt of 200k tokens or more", "input": 8, "output": 24, "cache_read": 2}}}, "change_pct": null}
+{"seq": 125, "at": "2026-11-17T04:37:59.000Z", "provider": "xai", "model": "grok-4.6", "kind": "changed", "field": "other_tiers", "old": null, "new": {"priority": {"input": 4, "output": 12, "cache_read": 1, "long_context": {"threshold_tokens": 199999, "applies_when": "prompt of 200k tokens or more", "input": 8, "output": 24, "cache_read": 2}}}, "change_pct": null}
+{"seq": 126, "at": "2026-11-17T04:37:59.000Z", "provider": "xai", "model": "grok-4.5", "kind": "changed", "field": "other_tiers", "old": null, "new": {"priority": {"input": 4, "output": 12, "cache_read": 0.6, "long_context": {"threshold_tokens": 199999, "applies_when": "prompt of 200k tokens or more", "input": 8, "output": 24, "cache_read": 1.2}}}, "change_pct": null}
+{"seq": 127, "at": "2026-11-17T04:37:59.000Z", "provider": "xai", "model": "grok-4.3", "kind": "changed", "field": "other_tiers", "old": null, "new": {"priority": {"input": 2.5, "output": 5, "cache_read": 0.4, "long_context": {"threshold_tokens": 199999, "applies_when": "prompt of 200k tokens or more", "input": 5, "output": 10, "cache_read": 0.8}}}, "change_pct": null}
+{"seq": 128, "at": "2026-11-17T04:37:59.000Z", "provider": "xai", "model": "grok-4.20-0309-reasoning", "kind": "changed", "field": "other_tiers", "old": null, "new": {"priority": {"input": 2.5, "output": 5, "cache_read": 0.4, "long_context": {"threshold_tokens": 199999, "applies_when": "prompt of 200k tokens or more", "input": 5, "output": 10, "cache_read": 0.8}}}, "change_pct": null}
+{"seq": 129, "at": "2026-11-17T04:37:59.000Z", "provider": "xai", "model": "grok-4.20-0309-non-reasoning", "kind": "changed", "field": "other_tiers", "old": null, "new": {"priority": {"input": 2.5, "output": 5, "cache_read": 0.4, "long_context": {"threshold_tokens": 199999, "applies_when": "prompt of 200k tokens or more", "input": 5, "output": 10, "cache_read": 0.8}}}, "change_pct": null}
+{"seq": 130, "at": "2026-11-17T04:37:59.000Z", "provider": "xai", "model": "grok-4.20-multi-agent-0309", "kind": "changed", "field": "other_tiers", "old": null, "new": {"priority": {"input": 2.5, "output": 5, "cache_read": 0.4, "long_context": {"threshold_tokens": 199999, "applies_when": "prompt of 200k tokens or more", "input": 5, "output": 10, "cache_read": 0.8}}}, "change_pct": null}
+{"seq": 131, "at": "2026-11-17T04:37:59.000Z", "provider": "xai", "model": "grok-build-0.1", "kind": "changed", "field": "other_tiers", "old": null, "new": {"priority": {"input": 2, "output": 4, "cache_read": 0.4, "long_context": {"threshold_tokens": 199999, "applies_when": "prompt of 200k tokens or more", "input": 4, "output": 8, "cache_read": 0.8}}}, "change_pct": null}
+{"seq": 132, "at": "2026-11-17T04:37:59.000Z", "provider": "groq", "model": "openai/gpt-oss-120b", "kind": "changed", "field": "cache_read", "old": null, "new": 0.075, "change_pct": null}
+{"seq": 133, "at": "2026-11-17T04:37:59.000Z", "provider": "groq", "model": "openai/gpt-oss-120b", "kind": "changed", "field": "batch_input", "old": null, "new": 0.075, "change_pct": null}
+{"seq": 134, "at": "2026-11-17T04:37:59.000Z", "provider": "groq", "model": "openai/gpt-oss-120b", "kind": "changed", "field": "batch_output", "old": null, "new": 0.3, "change_pct": null}
+{"seq": 135, "at": "2026-11-17T04:37:59.000Z", "provider": "groq", "model": "openai/gpt-oss-20b", "kind": "changed", "field": "cache_read", "old": null, "new": 0.0375, "change_pct": null}
+{"seq": 136, "at": "2026-11-17T04:37:59.000Z", "provider": "groq", "model": "openai/gpt-oss-20b", "kind": "changed", "field": "batch_input", "old": null, "new": 0.0375, "change_pct": null}
+{"seq": 137, "at": "2026-11-17T04:37:59.000Z", "provider": "groq", "model": "openai/gpt-oss-20b", "kind": "changed", "field": "batch_output", "old": null, "new": 0.15, "change_pct": null}
+{"seq": 138, "at": "2026-11-17T04:37:59.000Z", "provider": "groq", "model": "openai/gpt-oss-safeguard-20b", "kind": "changed", "field": "cache_read", "old": null, "new": 0.0375, "change_pct": null}
+{"seq": 139, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "amazon.nova-2-lite-v1:0", "kind": "added", "new": {"input": 0.33, "output": 2.75, "cache_read": 0.0825}}
+{"seq": 140, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "amazon.nova-lite-v1:0", "kind": "added", "new": {"input": 0.06, "output": 0.24, "cache_read": 0.015}}
+{"seq": 141, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "amazon.nova-micro-v1:0", "kind": "added", "new": {"input": 0.035, "output": 0.14, "cache_read": 0.00875}}
+{"seq": 142, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "amazon.nova-pro-v1:0", "kind": "added", "new": {"input": 0.8, "output": 3.2, "cache_read": 0.2}}
+{"seq": 143, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "deepseek.r1-v1:0", "kind": "added", "new": {"input": 1.35, "output": 5.4, "cache_read": null}}
+{"seq": 144, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "deepseek.v3-v1:0", "kind": "added", "new": {"input": 0.58, "output": 1.68, "cache_read": null}}
+{"seq": 145, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "deepseek.v3.2", "kind": "added", "new": {"input": 0.62, "output": 1.85, "cache_read": null}}
+{"seq": 146, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "google.gemma-3-12b-it", "kind": "added", "new": {"input": 0.09, "output": 0.29, "cache_read": null}}
+{"seq": 147, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "google.gemma-3-27b-it", "kind": "added", "new": {"input": 0.23, "output": 0.38, "cache_read": null}}
+{"seq": 148, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "google.gemma-3-4b-it", "kind": "added", "new": {"input": 0.04, "output": 0.08, "cache_read": null}}
+{"seq": 149, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "google.gemma-4-26b-a4b", "kind": "added", "new": {"input": 0.13, "output": 0.4, "cache_read": null}}
+{"seq": 150, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "google.gemma-4-31b", "kind": "added", "new": {"input": 0.14, "output": 0.4, "cache_read": null}}
+{"seq": 151, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "google.gemma-4-e2b", "kind": "added", "new": {"input": 0.04, "output": 0.08, "cache_read": null}}
+{"seq": 152, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "meta.llama3-1-70b-instruct-v1:0", "kind": "added", "new": {"input": 0.72, "output": 0.72, "cache_read": null}}
+{"seq": 153, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "meta.llama3-1-8b-instruct-v1:0", "kind": "added", "new": {"input": 0.22, "output": 0.22, "cache_read": null}}
+{"seq": 154, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "meta.llama3-2-11b-instruct-v1:0", "kind": "added", "new": {"input": 0.16, "output": 0.16, "cache_read": null}}
+{"seq": 155, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "meta.llama3-2-1b-instruct-v1:0", "kind": "added", "new": {"input": 0.1, "output": 0.1, "cache_read": null}}
+{"seq": 156, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "meta.llama3-2-3b-instruct-v1:0", "kind": "added", "new": {"input": 0.15, "output": 0.15, "cache_read": null}}
+{"seq": 157, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "meta.llama3-2-90b-instruct-v1:0", "kind": "added", "new": {"input": 0.72, "output": 0.72, "cache_read": null}}
+{"seq": 158, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "meta.llama3-3-70b-instruct-v1:0", "kind": "added", "new": {"input": 0.72, "output": 0.72, "cache_read": null}}
+{"seq": 159, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "meta.llama3-70b-instruct-v1:0", "kind": "added", "new": {"input": 2.65, "output": 3.5, "cache_read": null}}
+{"seq": 160, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "meta.llama3-8b-instruct-v1:0", "kind": "added", "new": {"input": 0.3, "output": 0.6, "cache_read": null}}
+{"seq": 161, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "meta.llama4-maverick-17b-instruct-v1:0", "kind": "added", "new": {"input": 0.24, "output": 0.97, "cache_read": null}}
+{"seq": 162, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "meta.llama4-scout-17b-instruct-v1:0", "kind": "added", "new": {"input": 0.17, "output": 0.66, "cache_read": null}}
+{"seq": 163, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "minimax.minimax-m2", "kind": "added", "new": {"input": 0.3, "output": 1.2, "cache_read": null}}
+{"seq": 164, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "minimax.minimax-m2.1", "kind": "added", "new": {"input": 0.3, "output": 1.2, "cache_read": null}}
+{"seq": 165, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "minimax.minimax-m2.5", "kind": "added", "new": {"input": 0.3, "output": 1.2, "cache_read": null}}
+{"seq": 166, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "mistral.devstral-2-123b", "kind": "added", "new": {"input": 0.4, "output": 2, "cache_read": null}}
+{"seq": 167, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "mistral.magistral-small-2509", "kind": "added", "new": {"input": 0.5, "output": 1.5, "cache_read": null}}
+{"seq": 168, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "mistral.ministral-3-14b-instruct", "kind": "added", "new": {"input": 0.2, "output": 0.2, "cache_read": null}}
+{"seq": 169, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "mistral.ministral-3-3b-instruct", "kind": "added", "new": {"input": 0.1, "output": 0.1, "cache_read": null}}
+{"seq": 170, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "mistral.ministral-3-8b-instruct", "kind": "added", "new": {"input": 0.15, "output": 0.15, "cache_read": null}}
+{"seq": 171, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "mistral.mistral-7b-instruct-v0:2", "kind": "added", "new": {"input": 0.15, "output": 0.2, "cache_read": null}}
+{"seq": 172, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "mistral.mistral-large-2402-v1:0", "kind": "added", "new": {"input": 4, "output": 12, "cache_read": null}}
+{"seq": 173, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "mistral.mistral-large-3-675b-instruct", "kind": "added", "new": {"input": 0.5, "output": 1.5, "cache_read": null}}
+{"seq": 174, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "mistral.mistral-small-2402-v1:0", "kind": "added", "new": {"input": 1, "output": 3, "cache_read": null}}
+{"seq": 175, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "mistral.mixtral-8x7b-instruct-v0:1", "kind": "added", "new": {"input": 0.45, "output": 0.7, "cache_read": null}}
+{"seq": 176, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "mistral.pixtral-large-2502-v1:0", "kind": "added", "new": {"input": 2, "output": 6, "cache_read": null}}
+{"seq": 177, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "mistral.voxtral-mini-3b-2507", "kind": "added", "new": {"input": 0.04, "output": 0.04, "cache_read": null}}
+{"seq": 178, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "mistral.voxtral-small-24b-2507", "kind": "added", "new": {"input": 0.1, "output": 0.3, "cache_read": null}}
+{"seq": 179, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "moonshot.kimi-k2-thinking", "kind": "added", "new": {"input": 0.6, "output": 2.5, "cache_read": null}}
+{"seq": 180, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "moonshotai.kimi-k2.5", "kind": "added", "new": {"input": 0.6, "output": 3, "cache_read": null}}
+{"seq": 181, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "moonshotai.kimi-k3", "kind": "added", "new": {"input": 3.3, "output": 16.5, "cache_read": 0.33}}
+{"seq": 182, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "nvidia.nemotron-nano-12b-v2", "kind": "added", "new": {"input": 0.2, "output": 0.6, "cache_read": null}}
+{"seq": 183, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "nvidia.nemotron-nano-3-30b", "kind": "added", "new": {"input": 0.06, "output": 0.24, "cache_read": null}}
+{"seq": 184, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "nvidia.nemotron-nano-9b-v2", "kind": "added", "new": {"input": 0.06, "output": 0.23, "cache_read": null}}
+{"seq": 185, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "nvidia.nemotron-super-3-120b", "kind": "added", "new": {"input": 0.15, "output": 0.65, "cache_read": null}}
+{"seq": 186, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "openai.gpt-oss-120b-1:0", "kind": "added", "new": {"input": 0.15, "output": 0.6, "cache_read": null}}
+{"seq": 187, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "openai.gpt-oss-20b-1:0", "kind": "added", "new": {"input": 0.07, "output": 0.3, "cache_read": null}}
+{"seq": 188, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "openai.gpt-oss-safeguard-120b", "kind": "added", "new": {"input": 0.15, "output": 0.6, "cache_read": null}}
+{"seq": 189, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "openai.gpt-oss-safeguard-20b", "kind": "added", "new": {"input": 0.07, "output": 0.2, "cache_read": null}}
+{"seq": 190, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "qwen.qwen3-235b-a22b-2507-v1:0", "kind": "added", "new": {"input": 0.22, "output": 0.88, "cache_read": null}}
+{"seq": 191, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "qwen.qwen3-32b-v1:0", "kind": "added", "new": {"input": 0.15, "output": 0.6, "cache_read": null}}
+{"seq": 192, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "qwen.qwen3-coder-30b-a3b-v1:0", "kind": "added", "new": {"input": 0.15, "output": 0.6, "cache_read": null}}
+{"seq": 193, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "qwen.qwen3-coder-480b-a35b-v1:0", "kind": "added", "new": {"input": 0.45, "output": 1.8, "cache_read": null}}
+{"seq": 194, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "qwen.qwen3-coder-next", "kind": "added", "new": {"input": 0.5, "output": 1.2, "cache_read": null}}
+{"seq": 195, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "qwen.qwen3-next-80b-a3b", "kind": "added", "new": {"input": 0.14, "output": 1.2, "cache_read": null}}
+{"seq": 196, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "qwen.qwen3-vl-235b-a22b", "kind": "added", "new": {"input": 0.53, "output": 2.66, "cache_read": null}}
+{"seq": 197, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "writer.palmyra-vision-7b", "kind": "added", "new": {"input": 0.15, "output": 0.6, "cache_read": null}}
+{"seq": 198, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "xai.grok-4.6", "kind": "added", "new": {"input": 2.2, "output": 6.6, "cache_read": 0.55}}
+{"seq": 199, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "xai.grok-4.7", "kind": "added", "new": {"input": 2.2, "output": 6.6, "cache_read": 0.55}}
+{"seq": 200, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "zai.glm-4.7", "kind": "added", "new": {"input": 0.6, "output": 2.2, "cache_read": null}}
+{"seq": 201, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "zai.glm-4.7-flash", "kind": "added", "new": {"input": 0.07, "output": 0.4, "cache_read": null}}
+{"seq": 202, "at": "2026-11-17T15:01:00.000Z", "provider": "bedrock", "model": "zai.glm-5", "kind": "added", "new": {"input": 1, "output": 3.2, "cache_read": null}}
+{"seq": 203, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "aion-labs/aion-2.0", "kind": "added", "new": {"input": 0.8, "output": 1.6, "cache_read": 0.2}}
+{"seq": 204, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "aion-labs/aion-3.0", "kind": "added", "new": {"input": 3, "output": 6, "cache_read": 0.75}}
+{"seq": 205, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "aion-labs/aion-3.0-mini", "kind": "added", "new": {"input": 0.7, "output": 1.4, "cache_read": 0.18}}
+{"seq": 206, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "aion-labs/aion-3.5", "kind": "added", "new": {"input": 3, "output": 6, "cache_read": 0.75}}
+{"seq": 207, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "aion-labs/aion-3.5-mini", "kind": "added", "new": {"input": 0.7, "output": 1.4, "cache_read": 0.18}}
+{"seq": 208, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "aion-labs/aion-rp-llama-3.1-8b", "kind": "added", "new": {"input": 0.8, "output": 1.6, "cache_read": null}}
+{"seq": 209, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "amazon/nova-2-lite-v1", "kind": "added", "new": {"input": 0.3, "output": 2.5, "cache_read": null}}
+{"seq": 210, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "amazon/nova-lite-v1", "kind": "added", "new": {"input": 0.06, "output": 0.24, "cache_read": null}}
+{"seq": 211, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "amazon/nova-micro-v1", "kind": "added", "new": {"input": 0.035, "output": 0.14, "cache_read": null}}
+{"seq": 212, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "amazon/nova-premier-v1", "kind": "added", "new": {"input": 2.5, "output": 12.5, "cache_read": 0.625}}
+{"seq": 213, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "amazon/nova-pro-v1", "kind": "added", "new": {"input": 0.8, "output": 3.2, "cache_read": null}}
+{"seq": 214, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "anthracite-org/magnum-v4-72b", "kind": "added", "new": {"input": 2.5, "output": 5, "cache_read": 2.5}}
+{"seq": 215, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "anthropic/claude-fable-5", "kind": "added", "new": {"input": 10, "output": 50, "cache_read": 1}}
+{"seq": 216, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "anthropic/claude-fable-5.1", "kind": "added", "new": {"input": 10, "output": 50, "cache_read": 0.25}}
+{"seq": 217, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "anthropic/claude-fable-5.2", "kind": "added", "new": {"input": 8, "output": 40, "cache_read": 0.2}}
+{"seq": 218, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "anthropic/claude-haiku-4.5", "kind": "added", "new": {"input": 1, "output": 5, "cache_read": 0.1}}
+{"seq": 219, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "anthropic/claude-haiku-5.5", "kind": "added", "new": {"input": 0.1, "output": 0.5, "cache_read": 0.01}}
+{"seq": 220, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "anthropic/claude-opus-4.1", "kind": "added", "new": {"input": 15, "output": 75, "cache_read": 1.5}}
+{"seq": 221, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "anthropic/claude-opus-4.5", "kind": "added", "new": {"input": 5, "output": 25, "cache_read": 0.5}}
+{"seq": 222, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "anthropic/claude-opus-4.6", "kind": "added", "new": {"input": 5, "output": 25, "cache_read": 0.5}}
+{"seq": 223, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "anthropic/claude-opus-4.7", "kind": "added", "new": {"input": 5, "output": 25, "cache_read": 0.5}}
+{"seq": 224, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "anthropic/claude-opus-4.8", "kind": "added", "new": {"input": 5, "output": 25, "cache_read": 0.5}}
+{"seq": 225, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "anthropic/claude-opus-5", "kind": "added", "new": {"input": 5, "output": 25, "cache_read": 0.5}}
+{"seq": 226, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "anthropic/claude-opus-5.5", "kind": "added", "new": {"input": 4, "output": 20, "cache_read": 0.2}}
+{"seq": 227, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "anthropic/claude-sonnet-4.5", "kind": "added", "new": {"input": 3, "output": 15, "cache_read": 0.3}}
+{"seq": 228, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "anthropic/claude-sonnet-4.6", "kind": "added", "new": {"input": 3, "output": 15, "cache_read": 0.3}}
+{"seq": 229, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "anthropic/claude-sonnet-5", "kind": "added", "new": {"input": 2, "output": 10, "cache_read": 0.2}}
+{"seq": 230, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "anthropic/claude-sonnet-5.5", "kind": "added", "new": {"input": 2, "output": 10, "cache_read": 0.1}}
+{"seq": 231, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "baidu/ernie-light-dt-1.0-intl", "kind": "added", "new": {"input": 1.13, "output": 3.94, "cache_read": 0.113}}
+{"seq": 232, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "bytedance-seed/seed-2-1-turbo", "kind": "added", "new": {"input": 0.5, "output": 2.5, "cache_read": null}}
+{"seq": 233, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "bytedance-seed/seed-2.0-lite", "kind": "added", "new": {"input": 0.25, "output": 2, "cache_read": null}}
+{"seq": 234, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "bytedance-seed/seed-2.0-mini", "kind": "added", "new": {"input": 0.1, "output": 0.4, "cache_read": null}}
+{"seq": 235, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "bytedance/ui-tars-1.5-7b", "kind": "added", "new": {"input": 0.1, "output": 0.2, "cache_read": 0.1}}
+{"seq": 236, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "cognitivecomputations/dolphin-mistral-24b-venice-edition", "kind": "added", "new": {"input": 0.2, "output": 0.9, "cache_read": null}}
+{"seq": 237, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "cohere/command-a", "kind": "added", "new": {"input": 2.5, "output": 10, "cache_read": null}}
+{"seq": 238, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "cohere/command-a-plus", "kind": "added", "new": {"input": 0.3, "output": 1.5, "cache_read": 0.15}}
+{"seq": 239, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "cohere/command-r-08-2024", "kind": "added", "new": {"input": 0.15, "output": 0.6, "cache_read": null}}
+{"seq": 240, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "cohere/command-r-plus-08-2024", "kind": "added", "new": {"input": 2.5, "output": 10, "cache_read": null}}
+{"seq": 241, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "cohere/command-r7b-12-2024", "kind": "added", "new": {"input": 0.0375, "output": 0.15, "cache_read": null}}
+{"seq": 242, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "deepseek/deepseek-chat", "kind": "added", "new": {"input": 0.2574, "output": 1.0287, "cache_read": null}}
+{"seq": 243, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "deepseek/deepseek-chat-v3-0324", "kind": "added", "new": {"input": 0.29, "output": 1.14, "cache_read": 0.11}}
+{"seq": 244, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "deepseek/deepseek-chat-v3.1", "kind": "added", "new": {"input": 0.25, "output": 0.95, "cache_read": 0.13}}
+{"seq": 245, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "deepseek/deepseek-r1-0528", "kind": "added", "new": {"input": 0.5, "output": 2.15, "cache_read": 0.35}}
+{"seq": 246, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "deepseek/deepseek-v3.1-terminus", "kind": "added", "new": {"input": 0.27, "output": 1, "cache_read": null}}
+{"seq": 247, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "deepseek/deepseek-v3.2", "kind": "added", "new": {"input": 0.26, "output": 0.38, "cache_read": 0.13}}
+{"seq": 248, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "deepseek/deepseek-v3.2-exp", "kind": "added", "new": {"input": 0.27, "output": 0.41, "cache_read": null}}
+{"seq": 249, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "deepseek/deepseek-v4-flash", "kind": "added", "new": {"input": 0.09, "output": 0.18, "cache_read": 0.018}}
+{"seq": 250, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "deepseek/deepseek-v4-flash-0731", "kind": "added", "new": {"input": 0.06, "output": 0.18, "cache_read": 0.015}}
+{"seq": 251, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "deepseek/deepseek-v4-flash-vision-exp", "kind": "added", "new": {"input": 0.44, "output": 1.32, "cache_read": 0.014}}
+{"seq": 252, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "deepseek/deepseek-v4-pro", "kind": "added", "new": {"input": 0.9, "output": 1.5, "cache_read": 0.25}}
+{"seq": 253, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "deepseek/deepseek-v4-pro-0813", "kind": "added", "new": {"input": 0.111, "output": 4.44, "cache_read": 0.097}}
+{"seq": 254, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "deepseek/deepseek-v4.1-flash", "kind": "added", "new": {"input": 0.3, "output": 1.2, "cache_read": 0.006}}
+{"seq": 255, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "deepseek/deepseek-v4.1-flash-1017", "kind": "added", "new": {"input": 0.036, "output": 0.5, "cache_read": 0.01}}
+{"seq": 256, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "elorian/glimpse", "kind": "added", "new": {"input": 0.6, "output": 3, "cache_read": 0.06}}
+{"seq": 257, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "fireworks/ember-1", "kind": "added", "new": {"input": 3, "output": 15, "cache_read": 0.3}}
+{"seq": 258, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "google/gemini-2.5-flash", "kind": "added", "new": {"input": 0.3, "output": 2.5, "cache_read": 0.03}}
+{"seq": 259, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "google/gemini-2.5-flash-image", "kind": "added", "new": {"input": 0.3, "output": 2.5, "cache_read": 0.03}}
+{"seq": 260, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "google/gemini-2.5-flash-lite", "kind": "added", "new": {"input": 0.1, "output": 0.4, "cache_read": 0.01}}
+{"seq": 261, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "google/gemini-2.5-pro", "kind": "added", "new": {"input": 1.25, "output": 10, "cache_read": 0.125}}
+{"seq": 262, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "google/gemini-2.5-pro-preview", "kind": "added", "new": {"input": 1.25, "output": 10, "cache_read": 0.125}}
+{"seq": 263, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "google/gemini-3-flash-preview", "kind": "added", "new": {"input": 0.5, "output": 3, "cache_read": 0.05}}
+{"seq": 264, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "google/gemini-3-pro-image", "kind": "added", "new": {"input": 2, "output": 12, "cache_read": 0.2}}
+{"seq": 265, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "google/gemini-3-pro-image-preview", "kind": "added", "new": {"input": 2, "output": 12, "cache_read": 0.2}}
+{"seq": 266, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "google/gemini-3.1-flash-image", "kind": "added", "new": {"input": 0.5, "output": 3, "cache_read": null}}
+{"seq": 267, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "google/gemini-3.1-flash-image-preview", "kind": "added", "new": {"input": 0.5, "output": 3, "cache_read": null}}
+{"seq": 268, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "google/gemini-3.1-flash-lite", "kind": "added", "new": {"input": 0.25, "output": 1.5, "cache_read": 0.025}}
+{"seq": 269, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "google/gemini-3.1-flash-lite-image", "kind": "added", "new": {"input": 0.25, "output": 1.5, "cache_read": null}}
+{"seq": 270, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "google/gemini-3.1-flash-lite-preview", "kind": "added", "new": {"input": 0.25, "output": 1.5, "cache_read": 0.025}}
+{"seq": 271, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "google/gemini-3.1-pro-preview", "kind": "added", "new": {"input": 2, "output": 12, "cache_read": 0.2}}
+{"seq": 272, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "google/gemini-3.1-pro-preview-customtools", "kind": "added", "new": {"input": 2, "output": 12, "cache_read": 0.2}}
+{"seq": 273, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "google/gemini-3.5-flash", "kind": "added", "new": {"input": 1.5, "output": 9, "cache_read": 0.15}}
+{"seq": 274, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "google/gemini-3.5-flash-lite", "kind": "added", "new": {"input": 0.3, "output": 2.5, "cache_read": 0.03}}
+{"seq": 275, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "google/gemini-3.6-flash", "kind": "added", "new": {"input": 0.75, "output": 3.75, "cache_read": 0.075}}
+{"seq": 276, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "google/gemini-3.7-flash", "kind": "added", "new": {"input": 0.75, "output": 3.75, "cache_read": 0.075}}
+{"seq": 277, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "google/gemini-3.8-flash", "kind": "added", "new": {"input": 0.825, "output": 4.125, "cache_read": 0.0825}}
+{"seq": 278, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "google/gemini-4-argon", "kind": "added", "new": {"input": 2, "output": 10, "cache_read": 0.1}}
+{"seq": 279, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "google/gemini-4-carbon", "kind": "added", "new": {"input": 2, "output": 10, "cache_read": 0.1}}
+{"seq": 280, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "google/gemini-4-hydrogen", "kind": "added", "new": {"input": 1.5, "output": 7.5, "cache_read": 0.075}}
+{"seq": 281, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "google/gemini-nano-banana-2.1", "kind": "added", "new": {"input": 1.5, "output": 7.5, "cache_read": null}}
+{"seq": 282, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "google/gemini-omni-1.1-flash", "kind": "added", "new": {"input": 1.5, "output": 9, "cache_read": null}}
+{"seq": 283, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "google/gemini-omni-1.2-flash", "kind": "added", "new": {"input": 1.5, "output": 9, "cache_read": null}}
+{"seq": 284, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "google/gemma-2-27b-it", "kind": "added", "new": {"input": 0.65, "output": 0.65, "cache_read": null}}
+{"seq": 285, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "google/gemma-3-12b-it", "kind": "added", "new": {"input": 0.05, "output": 0.15, "cache_read": null}}
+{"seq": 286, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "google/gemma-3-27b-it", "kind": "added", "new": {"input": 0.08, "output": 0.35, "cache_read": 0.04}}
+{"seq": 287, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "google/gemma-3-4b-it", "kind": "added", "new": {"input": 0.05, "output": 0.1, "cache_read": null}}
+{"seq": 288, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "google/gemma-4-26b-a4b-it", "kind": "added", "new": {"input": 0.09, "output": 0.3, "cache_read": 0.05}}
+{"seq": 289, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "google/gemma-4-31b-it", "kind": "added", "new": {"input": 0.2, "output": 0.4, "cache_read": null}}
+{"seq": 290, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "gryphe/mythomax-l2-13b", "kind": "added", "new": {"input": 0.08, "output": 0.11, "cache_read": null}}
+{"seq": 291, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "ibm-granite/granite-4.2-8b", "kind": "added", "new": {"input": 0.06, "output": 0.15, "cache_read": 0.015}}
+{"seq": 292, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "inclusionai/ling-3.0-flash", "kind": "added", "new": {"input": 0.021, "output": 0.063, "cache_read": 0.0042}}
+{"seq": 293, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "inclusionai/ling-3.0-flash-vl", "kind": "added", "new": {"input": 0.06, "output": 0.18, "cache_read": 0.012}}
+{"seq": 294, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "inclusionai/ling-3.0-tiny", "kind": "added", "new": {"input": 0.015, "output": 0.045, "cache_read": 0.003}}
+{"seq": 295, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "inclusionai/ling-3.1-flash", "kind": "added", "new": {"input": 0.045, "output": 0.135, "cache_read": 0.009}}
+{"seq": 296, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "inference-net/schematron-v2-small", "kind": "added", "new": {"input": 0.05, "output": 0.23, "cache_read": 0.05}}
+{"seq": 297, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "inference-net/schematron-v2-turbo", "kind": "added", "new": {"input": 0.03, "output": 0.15, "cache_read": 0.03}}
+{"seq": 298, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "kt/midm-k-3.0-pro", "kind": "added", "new": {"input": 0.2, "output": 0.8, "cache_read": 0.04}}
+{"seq": 299, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "liquid/lfm-2.5-24b-a2b", "kind": "added", "new": {"input": 0.05, "output": 0.7, "cache_read": 0.025}}
+{"seq": 300, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "liquid/lfm-3-1.7b", "kind": "added", "new": {"input": 0.08, "output": 0.2, "cache_read": 0.02}}
+{"seq": 301, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "mancer/weaver", "kind": "added", "new": {"input": 0.3, "output": 0.5, "cache_read": 0.3}}
+{"seq": 302, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "meituan/longcat-2.0", "kind": "added", "new": {"input": 0.3, "output": 1.2, "cache_read": 0.006}}
+{"seq": 303, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "meta-llama/llama-3.1-70b-instruct", "kind": "added", "new": {"input": 0.72, "output": 0.72, "cache_read": null}}
+{"seq": 304, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "meta-llama/llama-3.1-8b-instruct", "kind": "added", "new": {"input": 0.02, "output": 0.04, "cache_read": null}}
+{"seq": 305, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "meta-llama/llama-3.2-1b-instruct", "kind": "added", "new": {"input": 0.027, "output": 0.201, "cache_read": null}}
+{"seq": 306, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "meta-llama/llama-3.2-3b-instruct", "kind": "added", "new": {"input": 0.0509, "output": 0.335, "cache_read": null}}
+{"seq": 307, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "meta-llama/llama-3.3-70b-instruct", "kind": "added", "new": {"input": 0.71, "output": 0.71, "cache_read": 0.71}}
+{"seq": 308, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "meta-llama/llama-4-maverick", "kind": "added", "new": {"input": 0.35, "output": 1, "cache_read": 0.17}}
+{"seq": 309, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "meta-llama/llama-4-scout", "kind": "added", "new": {"input": 0.1, "output": 0.3, "cache_read": null}}
+{"seq": 310, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "meta-llama/llama-guard-4-12b", "kind": "added", "new": {"input": 0.18, "output": 0.18, "cache_read": null}}
+{"seq": 311, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "meta/muse-ember", "kind": "added", "new": {"input": 0.1, "output": 0.5, "cache_read": 0.004}}
+{"seq": 312, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "meta/muse-glimmer-30b", "kind": "added", "new": {"input": 0.35, "output": 1.5, "cache_read": 0.04}}
+{"seq": 313, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "meta/muse-spark-1.1", "kind": "added", "new": {"input": 1.25, "output": 4.25, "cache_read": 0.15}}
+{"seq": 314, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "meta/muse-spark-1.2", "kind": "added", "new": {"input": 1.25, "output": 4.25, "cache_read": 0.15}}
+{"seq": 315, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "meta/muse-spark-1.2-contributor", "kind": "added", "new": {"input": 0.1, "output": 0.2, "cache_read": 0.002}}
+{"seq": 316, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "meta/muse-spark-1.3", "kind": "added", "new": {"input": 1.25, "output": 4.25, "cache_read": 0.15}}
+{"seq": 317, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "meta/muse-spark-1.3-contributor", "kind": "added", "new": {"input": 0.1, "output": 0.2, "cache_read": 0.002}}
+{"seq": 318, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "meta/muse-spark-open", "kind": "added", "new": {"input": 1.25, "output": 4.25, "cache_read": 0.15}}
+{"seq": 319, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "meta/muse-wonder", "kind": "added", "new": {"input": 4, "output": 20, "cache_read": 0.2}}
+{"seq": 320, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "microsoft/phi-4", "kind": "added", "new": {"input": 0.07, "output": 0.14, "cache_read": null}}
+{"seq": 321, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "minimax/minimax-m2.5", "kind": "added", "new": {"input": 0.295, "output": 1.2, "cache_read": 0.06}}
+{"seq": 322, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "minimax/minimax-m2.7", "kind": "added", "new": {"input": 0.21, "output": 0.84, "cache_read": 0.042}}
+{"seq": 323, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "minimax/minimax-m3", "kind": "added", "new": {"input": 0.3, "output": 1.2, "cache_read": 0.06}}
+{"seq": 324, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "minimax/minimax-m3.1-flash", "kind": "added", "new": {"input": 0.15, "output": 0.6, "cache_read": 0.015}}
+{"seq": 325, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "mistralai/codestral-2508", "kind": "added", "new": {"input": 0.3, "output": 0.9, "cache_read": 0.03}}
+{"seq": 326, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "mistralai/devstral-2512", "kind": "added", "new": {"input": 0.4, "output": 2, "cache_read": 0.04}}
+{"seq": 327, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "mistralai/ministral-14b-2512", "kind": "added", "new": {"input": 0.2, "output": 0.2, "cache_read": 0.02}}
+{"seq": 328, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "mistralai/ministral-3b-2512", "kind": "added", "new": {"input": 0.1, "output": 0.1, "cache_read": 0.01}}
+{"seq": 329, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "mistralai/ministral-8b-2512", "kind": "added", "new": {"input": 0.15, "output": 0.15, "cache_read": 0.015}}
+{"seq": 330, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "mistralai/mistral-large", "kind": "added", "new": {"input": 2, "output": 6, "cache_read": 0.2}}
+{"seq": 331, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "mistralai/mistral-large-2407", "kind": "added", "new": {"input": 2, "output": 6, "cache_read": 0.2}}
+{"seq": 332, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "mistralai/mistral-large-2512", "kind": "added", "new": {"input": 0.5, "output": 1.5, "cache_read": 0.05}}
+{"seq": 333, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "mistralai/mistral-large-4-0", "kind": "added", "new": {"input": 0.7, "output": 2.1, "cache_read": 0.07}}
+{"seq": 334, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "mistralai/mistral-medium-3", "kind": "added", "new": {"input": 0.4, "output": 2, "cache_read": 0.04}}
+{"seq": 335, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "mistralai/mistral-medium-3-5", "kind": "added", "new": {"input": 1.5, "output": 7.5, "cache_read": null}}
+{"seq": 336, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "mistralai/mistral-medium-3.1", "kind": "added", "new": {"input": 0.4, "output": 2, "cache_read": 0.04}}
+{"seq": 337, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "mistralai/mistral-nemo", "kind": "added", "new": {"input": 0.029, "output": 0.03, "cache_read": null}}
+{"seq": 338, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "mistralai/mistral-saba", "kind": "added", "new": {"input": 0.2, "output": 0.6, "cache_read": 0.02}}
+{"seq": 339, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "mistralai/mistral-small-24b-instruct-2501", "kind": "added", "new": {"input": 0.05, "output": 0.08, "cache_read": null}}
+{"seq": 340, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "mistralai/mistral-small-2603", "kind": "added", "new": {"input": 0.15, "output": 0.6, "cache_read": 0.015}}
+{"seq": 341, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "mistralai/mistral-small-3.1-24b-instruct", "kind": "added", "new": {"input": 0.351, "output": 0.555, "cache_read": null}}
+{"seq": 342, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "mistralai/mistral-small-3.2-24b-instruct", "kind": "added", "new": {"input": 0.1, "output": 0.3, "cache_read": 0.01}}
+{"seq": 343, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "mistralai/mixtral-8x22b-instruct", "kind": "added", "new": {"input": 2, "output": 6, "cache_read": 0.2}}
+{"seq": 344, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "mistralai/voxtral-small-24b-2507", "kind": "added", "new": {"input": 0.1, "output": 0.3, "cache_read": 0.01}}
+{"seq": 345, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "moondream/moondream3-preview", "kind": "added", "new": {"input": 0.3, "output": 2.5, "cache_read": null}}
+{"seq": 346, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "moondream/moondream3.1-9b-a2b", "kind": "added", "new": {"input": 0.3, "output": 2.5, "cache_read": null}}
+{"seq": 347, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "moonshotai/kimi-k2", "kind": "added", "new": {"input": 0.57, "output": 2.3, "cache_read": null}}
+{"seq": 348, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "moonshotai/kimi-k2-0905", "kind": "added", "new": {"input": 0.6, "output": 2.5, "cache_read": null}}
+{"seq": 349, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "moonshotai/kimi-k2-thinking", "kind": "added", "new": {"input": 0.6, "output": 2.5, "cache_read": 0.15}}
+{"seq": 350, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "moonshotai/kimi-k2.5", "kind": "added", "new": {"input": 0.5, "output": 2.5, "cache_read": 0.15}}
+{"seq": 351, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "moonshotai/kimi-k2.6", "kind": "added", "new": {"input": 0.65, "output": 3.41, "cache_read": 0.15}}
+{"seq": 352, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "moonshotai/kimi-k2.7-code", "kind": "added", "new": {"input": 0.7, "output": 3.75, "cache_read": 0.16}}
+{"seq": 353, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "moonshotai/kimi-k3", "kind": "added", "new": {"input": 0.192, "output": 16, "cache_read": 0.182}}
+{"seq": 354, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "moonshotai/kimi-k3.1-pro", "kind": "added", "new": {"input": 0.2403, "output": 8.4023, "cache_read": 0.2}}
+{"seq": 355, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "morph/morph-v3-fast", "kind": "added", "new": {"input": 0.8, "output": 1.2, "cache_read": null}}
+{"seq": 356, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "morph/morph-v3-large", "kind": "added", "new": {"input": 0.9, "output": 1.9, "cache_read": null}}
+{"seq": 357, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "motif-technologies/motif-3", "kind": "added", "new": {"input": 0.3, "output": 1.2, "cache_read": 0.06}}
+{"seq": 358, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "nex-agi/nex-n2.5-mini", "kind": "added", "new": {"input": 0.025, "output": 0.1, "cache_read": 0.0025}}
+{"seq": 359, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "nex-agi/nex-n2.5-pro", "kind": "added", "new": {"input": 0.075, "output": 0.25, "cache_read": 0.015}}
+{"seq": 360, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "nex-agi/nex-n2.6", "kind": "added", "new": {"input": 0.12, "output": 0.4, "cache_read": 0.024}}
+{"seq": 361, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "nousresearch/hermes-4-405b", "kind": "added", "new": {"input": 1, "output": 3, "cache_read": 0.2}}
+{"seq": 362, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "nvidia/nemotron-3-nano-30b-a3b", "kind": "added", "new": {"input": 0.06, "output": 0.24, "cache_read": 0.012}}
+{"seq": 363, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "nvidia/nemotron-3-super-120b-a12b", "kind": "added", "new": {"input": 0.075, "output": 0.4, "cache_read": null}}
+{"seq": 364, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "nvidia/nemotron-3-ultra-550b-a55b", "kind": "added", "new": {"input": 0.5, "output": 2.2, "cache_read": 0.1}}
+{"seq": 365, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "nvidia/nemotron-3.5-content-safety", "kind": "added", "new": {"input": 0.2, "output": 0.2, "cache_read": null}}
+{"seq": 366, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "nvidia/nemotron-3.5-lightning", "kind": "added", "new": {"input": 0.07, "output": 0.2, "cache_read": 0.04}}
+{"seq": 367, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "nvidia/nemotron-3.5-super-vl", "kind": "added", "new": {"input": 0.15, "output": 0.5, "cache_read": 0.02}}
+{"seq": 368, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-3.5-turbo-0613", "kind": "added", "new": {"input": 1, "output": 2, "cache_read": null}}
+{"seq": 369, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-3.5-turbo-16k", "kind": "added", "new": {"input": 3, "output": 4, "cache_read": null}}
+{"seq": 370, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-4", "kind": "added", "new": {"input": 30, "output": 60, "cache_read": null}}
+{"seq": 371, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-4.1", "kind": "added", "new": {"input": 2, "output": 8, "cache_read": 0.5}}
+{"seq": 372, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-4.1-mini", "kind": "added", "new": {"input": 0.4, "output": 1.6, "cache_read": 0.1}}
+{"seq": 373, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-4.1-nano", "kind": "added", "new": {"input": 0.1, "output": 0.4, "cache_read": 0.03}}
+{"seq": 374, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-4o", "kind": "added", "new": {"input": 2.5, "output": 10, "cache_read": 1.25}}
+{"seq": 375, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-4o-2024-05-13", "kind": "added", "new": {"input": 5, "output": 15, "cache_read": null}}
+{"seq": 376, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-4o-2024-08-06", "kind": "added", "new": {"input": 2.5, "output": 10, "cache_read": 1.25}}
+{"seq": 377, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-4o-2024-11-20", "kind": "added", "new": {"input": 2.5, "output": 10, "cache_read": 1.25}}
+{"seq": 378, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-4o-mini", "kind": "added", "new": {"input": 0.15, "output": 0.6, "cache_read": 0.075}}
+{"seq": 379, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-4o-mini-2024-07-18", "kind": "added", "new": {"input": 0.15, "output": 0.6, "cache_read": 0.075}}
+{"seq": 380, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-5", "kind": "added", "new": {"input": 1.25, "output": 10, "cache_read": 0.125}}
+{"seq": 381, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-5-image", "kind": "added", "new": {"input": 10, "output": 10, "cache_read": 1.25}}
+{"seq": 382, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-5-image-mini", "kind": "added", "new": {"input": 2.5, "output": 2, "cache_read": 0.25}}
+{"seq": 383, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-5-mini", "kind": "added", "new": {"input": 0.25, "output": 2, "cache_read": 0.025}}
+{"seq": 384, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-5-nano", "kind": "added", "new": {"input": 0.05, "output": 0.4, "cache_read": 0.005}}
+{"seq": 385, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-5-pro", "kind": "added", "new": {"input": 15, "output": 120, "cache_read": null}}
+{"seq": 386, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-5.1", "kind": "added", "new": {"input": 1.25, "output": 10, "cache_read": 0.125}}
+{"seq": 387, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-5.1-codex", "kind": "added", "new": {"input": 1.25, "output": 10, "cache_read": 0.13}}
+{"seq": 388, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-5.1-codex-max", "kind": "added", "new": {"input": 1.25, "output": 10, "cache_read": 0.125}}
+{"seq": 389, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-5.1-codex-mini", "kind": "added", "new": {"input": 0.25, "output": 2, "cache_read": 0.03}}
+{"seq": 390, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-5.2", "kind": "added", "new": {"input": 1.75, "output": 14, "cache_read": 0.175}}
+{"seq": 391, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-5.2-chat", "kind": "added", "new": {"input": 1.75, "output": 14, "cache_read": 0.175}}
+{"seq": 392, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-5.2-codex", "kind": "added", "new": {"input": 1.75, "output": 14, "cache_read": 0.175}}
+{"seq": 393, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-5.2-pro", "kind": "added", "new": {"input": 21, "output": 168, "cache_read": null}}
+{"seq": 394, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-5.3-codex", "kind": "added", "new": {"input": 1.75, "output": 14, "cache_read": 0.175}}
+{"seq": 395, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-5.4", "kind": "added", "new": {"input": 2.5, "output": 15, "cache_read": 0.25}}
+{"seq": 396, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-5.4-image-2", "kind": "added", "new": {"input": 8, "output": 15, "cache_read": 2}}
+{"seq": 397, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-5.4-mini", "kind": "added", "new": {"input": 0.75, "output": 4.5, "cache_read": 0.075}}
+{"seq": 398, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-5.4-nano", "kind": "added", "new": {"input": 0.2, "output": 1.25, "cache_read": 0.02}}
+{"seq": 399, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-5.4-pro", "kind": "added", "new": {"input": 30, "output": 180, "cache_read": null}}
+{"seq": 400, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-5.5", "kind": "added", "new": {"input": 5, "output": 30, "cache_read": 0.5}}
+{"seq": 401, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-5.5-pro", "kind": "added", "new": {"input": 30, "output": 180, "cache_read": null}}
+{"seq": 402, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-5.6-luna", "kind": "added", "new": {"input": 0.2, "output": 1.2, "cache_read": 0.02}}
+{"seq": 403, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-5.6-luna-pro", "kind": "added", "new": {"input": 0.2, "output": 1.2, "cache_read": 0.02}}
+{"seq": 404, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-5.6-sol", "kind": "added", "new": {"input": 4, "output": 20, "cache_read": 0.4}}
+{"seq": 405, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-5.6-sol-pro", "kind": "added", "new": {"input": 4, "output": 20, "cache_read": 0.4}}
+{"seq": 406, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-5.6-terra", "kind": "added", "new": {"input": 2, "output": 12, "cache_read": 0.2}}
+{"seq": 407, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-5.6-terra-pro", "kind": "added", "new": {"input": 2, "output": 12, "cache_read": 0.2}}
+{"seq": 408, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-6-astra", "kind": "added", "new": {"input": 10, "output": 50, "cache_read": 1}}
+{"seq": 409, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-6-astra-pro", "kind": "added", "new": {"input": 10, "output": 50, "cache_read": 1}}
+{"seq": 410, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-6-luna", "kind": "added", "new": {"input": 0.1, "output": 0.5, "cache_read": 0.01}}
+{"seq": 411, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-6-luna-pro", "kind": "added", "new": {"input": 0.1, "output": 0.5, "cache_read": 0.01}}
+{"seq": 412, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-6-sol", "kind": "added", "new": {"input": 2, "output": 10, "cache_read": 0.2}}
+{"seq": 413, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-6-sol-pro", "kind": "added", "new": {"input": 2, "output": 10, "cache_read": 0.2}}
+{"seq": 414, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-6.1-sol", "kind": "added", "new": {"input": 2, "output": 10, "cache_read": 0.1}}
+{"seq": 415, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-6.1-sol-pro", "kind": "added", "new": {"input": 2, "output": 10, "cache_read": 0.1}}
+{"seq": 416, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-6.1-terra", "kind": "added", "new": {"input": 1, "output": 5, "cache_read": 0.05}}
+{"seq": 417, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-6.1-terra-pro", "kind": "added", "new": {"input": 1, "output": 5, "cache_read": 0.05}}
+{"seq": 418, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-audio", "kind": "added", "new": {"input": 2.5, "output": 10, "cache_read": null}}
+{"seq": 419, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-audio-mini", "kind": "added", "new": {"input": 0.6, "output": 2.4, "cache_read": null}}
+{"seq": 420, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-chat-latest", "kind": "added", "new": {"input": 5, "output": 30, "cache_read": 0.5}}
+{"seq": 421, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-oss-120b", "kind": "added", "new": {"input": 0.15, "output": 0.6, "cache_read": 0.075}}
+{"seq": 422, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-oss-20b", "kind": "added", "new": {"input": 0.018, "output": 0.09, "cache_read": 0.009}}
+{"seq": 423, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/gpt-oss-safeguard-20b", "kind": "added", "new": {"input": 0.075, "output": 0.3, "cache_read": 0.0375}}
+{"seq": 424, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/o3", "kind": "added", "new": {"input": 2, "output": 8, "cache_read": 0.5}}
+{"seq": 425, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "openai/o3-pro", "kind": "added", "new": {"input": 20, "output": 80, "cache_read": null}}
+{"seq": 426, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "particle-ai/particle-1", "kind": "added", "new": {"input": 0.06, "output": 0.5, "cache_read": 0.003}}
+{"seq": 427, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "perceptron/perceptron-mk1", "kind": "added", "new": {"input": 0.15, "output": 1.5, "cache_read": null}}
+{"seq": 428, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "perceptron/perceptron-mk1.5", "kind": "added", "new": {"input": 0.15, "output": 1.5, "cache_read": null}}
+{"seq": 429, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "perplexity/sonar", "kind": "added", "new": {"input": 1, "output": 1, "cache_read": null}}
+{"seq": 430, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "perplexity/sonar-deep-research", "kind": "added", "new": {"input": 2, "output": 8, "cache_read": null}}
+{"seq": 431, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "perplexity/sonar-pro", "kind": "added", "new": {"input": 3, "output": 15, "cache_read": null}}
+{"seq": 432, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "perplexity/sonar-pro-search", "kind": "added", "new": {"input": 3, "output": 15, "cache_read": null}}
+{"seq": 433, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "perplexity/sonar-reasoning-pro", "kind": "added", "new": {"input": 2, "output": 8, "cache_read": null}}
+{"seq": 434, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "prism-ml/ternary-bonsai-2-27b", "kind": "added", "new": {"input": 0.075, "output": 0.5, "cache_read": 0.0375}}
+{"seq": 435, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "prism-ml/ternary-bonsai-2-9b", "kind": "added", "new": {"input": 0.08, "output": 0.13, "cache_read": 0.04}}
+{"seq": 436, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "qwen/qwen-2.5-72b-instruct", "kind": "added", "new": {"input": 0.36, "output": 0.4, "cache_read": null}}
+{"seq": 437, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "qwen/qwen-2.5-coder-32b-instruct", "kind": "added", "new": {"input": 0.66, "output": 1, "cache_read": null}}
+{"seq": 438, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "qwen/qwen-plus", "kind": "added", "new": {"input": 0.26, "output": 0.78, "cache_read": 0.052}}
+{"seq": 439, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "qwen/qwen2.5-vl-72b-instruct", "kind": "added", "new": {"input": 0.8, "output": 1, "cache_read": 0.4}}
+{"seq": 440, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "qwen/qwen3-14b", "kind": "added", "new": {"input": 0.12, "output": 0.24, "cache_read": null}}
+{"seq": 441, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "qwen/qwen3-235b-a22b-2507", "kind": "added", "new": {"input": 0.14, "output": 0.8, "cache_read": 0.05}}
+{"seq": 442, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "qwen/qwen3-235b-a22b-thinking-2507", "kind": "added", "new": {"input": 0.45, "output": 3.5, "cache_read": null}}
+{"seq": 443, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "qwen/qwen3-30b-a3b", "kind": "added", "new": {"input": 0.12, "output": 0.5, "cache_read": null}}
+{"seq": 444, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "qwen/qwen3-30b-a3b-instruct-2507", "kind": "added", "new": {"input": 0.1, "output": 0.3, "cache_read": 0.1}}
+{"seq": 445, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "qwen/qwen3-32b", "kind": "added", "new": {"input": 0.08, "output": 0.28, "cache_read": null}}
+{"seq": 446, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "qwen/qwen3-coder", "kind": "added", "new": {"input": 0.3, "output": 1, "cache_read": 0.1}}
+{"seq": 447, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "qwen/qwen3-coder-30b-a3b-instruct", "kind": "added", "new": {"input": 0.15, "output": 0.6, "cache_read": null}}
+{"seq": 448, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "qwen/qwen3-coder-flash", "kind": "added", "new": {"input": 0.195, "output": 0.975, "cache_read": 0.039}}
+{"seq": 449, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "qwen/qwen3-coder-next", "kind": "added", "new": {"input": 0.12, "output": 0.8, "cache_read": 0.07}}
+{"seq": 450, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "qwen/qwen3-next-80b-a3b-instruct", "kind": "added", "new": {"input": 0.09, "output": 1.1, "cache_read": null}}
+{"seq": 451, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "qwen/qwen3-vl-235b-a22b-instruct", "kind": "added", "new": {"input": 0.21, "output": 1.9, "cache_read": 0.1}}
+{"seq": 452, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "qwen/qwen3-vl-30b-a3b-instruct", "kind": "added", "new": {"input": 0.15, "output": 0.6, "cache_read": null}}
+{"seq": 453, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "qwen/qwen3-vl-8b-instruct", "kind": "added", "new": {"input": 0.25, "output": 0.75, "cache_read": 0.12}}
+{"seq": 454, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "qwen/qwen3.5-122b-a10b", "kind": "added", "new": {"input": 0.26, "output": 2.08, "cache_read": null}}
+{"seq": 455, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "qwen/qwen3.5-27b", "kind": "added", "new": {"input": 0.26, "output": 2.6, "cache_read": null}}
+{"seq": 456, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "qwen/qwen3.5-35b-a3b", "kind": "added", "new": {"input": 0.14, "output": 1, "cache_read": 0.05}}
+{"seq": 457, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "qwen/qwen3.5-397b-a17b", "kind": "added", "new": {"input": 0.45, "output": 3, "cache_read": 0.22}}
+{"seq": 458, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "qwen/qwen3.5-9b", "kind": "added", "new": {"input": 0.17, "output": 0.25, "cache_read": 0.153}}
+{"seq": 459, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "qwen/qwen3.5-flash-02-23", "kind": "added", "new": {"input": 0.065, "output": 0.26, "cache_read": null}}
+{"seq": 460, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "qwen/qwen3.5-plus-02-15", "kind": "added", "new": {"input": 0.26, "output": 1.56, "cache_read": null}}
+{"seq": 461, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "qwen/qwen3.5-plus-20260420", "kind": "added", "new": {"input": 0.3, "output": 1.8, "cache_read": null}}
+{"seq": 462, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "qwen/qwen3.6-27b", "kind": "added", "new": {"input": 0.32, "output": 3.2, "cache_read": null}}
+{"seq": 463, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "qwen/qwen3.6-35b-a3b", "kind": "added", "new": {"input": 0.1, "output": 0.9, "cache_read": 0.025}}
+{"seq": 464, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "qwen/qwen3.6-flash", "kind": "added", "new": {"input": 0.1875, "output": 1.125, "cache_read": null}}
+{"seq": 465, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "qwen/qwen3.6-plus", "kind": "added", "new": {"input": 0.325, "output": 1.95, "cache_read": null}}
+{"seq": 466, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "qwen/qwen3.7-flash", "kind": "added", "new": {"input": 0.03, "output": 0.13, "cache_read": 0.006}}
+{"seq": 467, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "qwen/qwen3.7-max", "kind": "added", "new": {"input": 1.475, "output": 4.425, "cache_read": 0.295}}
+{"seq": 468, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "qwen/qwen3.7-plus", "kind": "added", "new": {"input": 0.32, "output": 1.28, "cache_read": 0.064}}
+{"seq": 469, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "qwen/qwen3.8-2.4t-a95b", "kind": "added", "new": {"input": 2, "output": 6, "cache_read": 0.25}}
+{"seq": 470, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "qwen/qwen3.8-27b", "kind": "added", "new": {"input": 0.15, "output": 1.875, "cache_read": 0.0375}}
+{"seq": 471, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "qwen/qwen3.8-flash", "kind": "added", "new": {"input": 0.15, "output": 0.47, "cache_read": 0.016}}
+{"seq": 472, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "qwen/qwen3.8-max-0902", "kind": "added", "new": {"input": 2, "output": 6, "cache_read": 0.25}}
+{"seq": 473, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "qwen/qwen3.8-max-prime", "kind": "added", "new": {"input": 4, "output": 12, "cache_read": 0.5}}
+{"seq": 474, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "qwen/qwen3.8-omni-flash", "kind": "added", "new": {"input": 0.15, "output": 0.47, "cache_read": 0.016}}
+{"seq": 475, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "qwen/qwen4-max", "kind": "added", "new": {"input": 1.425, "output": 4.275, "cache_read": 0.07125}}
+{"seq": 476, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "reflection/beam-1.0-501b-a23b", "kind": "added", "new": {"input": 0.3, "output": 1, "cache_read": 0.04}}
+{"seq": 477, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "rekaai/reka-edge", "kind": "added", "new": {"input": 0.1, "output": 0.1, "cache_read": null}}
+{"seq": 478, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "rekaai/reka-flash-3", "kind": "added", "new": {"input": 0.1, "output": 0.2, "cache_read": null}}
+{"seq": 479, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "relace/relace-apply-3", "kind": "added", "new": {"input": 0.85, "output": 1.25, "cache_read": null}}
+{"seq": 480, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "relace/relace-search", "kind": "added", "new": {"input": 1, "output": 3, "cache_read": null}}
+{"seq": 481, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "ricursiveai/ripple-65b-preview", "kind": "added", "new": {"input": 0.1, "output": 0.3, "cache_read": 0.025}}
+{"seq": 482, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "sakana/fugu-max", "kind": "added", "new": {"input": 2, "output": 6, "cache_read": 0.25}}
+{"seq": 483, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "sakana/fugu-ultra", "kind": "added", "new": {"input": 5, "output": 30, "cache_read": 0.5}}
+{"seq": 484, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "sakana/fugu-ultra-v2", "kind": "added", "new": {"input": 5, "output": 30, "cache_read": 0.5}}
+{"seq": 485, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "sakana/sakana-namazu", "kind": "added", "new": {"input": 0.95, "output": 4, "cache_read": 0.15}}
+{"seq": 486, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "sao10k/l3-lunaris-8b", "kind": "added", "new": {"input": 0.04, "output": 0.05, "cache_read": null}}
+{"seq": 487, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "sao10k/l3.1-euryale-70b", "kind": "added", "new": {"input": 0.85, "output": 0.85, "cache_read": null}}
+{"seq": 488, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "stepfun/step-3.7-flash", "kind": "added", "new": {"input": 0.2, "output": 1.15, "cache_read": 0.04}}
+{"seq": 489, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "stepfun/step-5-preview", "kind": "added", "new": {"input": 1, "output": 2.7, "cache_read": 0.1}}
+{"seq": 490, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "tencent/hy-mt2-1.8b", "kind": "added", "new": {"input": 0.044, "output": 0.177, "cache_read": null}}
+{"seq": 491, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "tencent/hy-mt2-30b-a3b", "kind": "added", "new": {"input": 0.074, "output": 0.295, "cache_read": null}}
+{"seq": 492, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "tencent/hy-mt2-7b", "kind": "added", "new": {"input": 0.074, "output": 0.295, "cache_read": null}}
+{"seq": 493, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "tencent/hy3", "kind": "added", "new": {"input": 0.132, "output": 0.528, "cache_read": 0.033}}
+{"seq": 494, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "tencent/hy3-preview", "kind": "added", "new": {"input": 0.18, "output": 0.6, "cache_read": 0.06}}
+{"seq": 495, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "tencent/hy4", "kind": "added", "new": {"input": 0.417, "output": 1.2505, "cache_read": 0.021}}
+{"seq": 496, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "tencent/hy4-flash", "kind": "added", "new": {"input": 0.035, "output": 0.1405, "cache_read": 0.0015}}
+{"seq": 497, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "tencent/hy4-preview", "kind": "added", "new": {"input": 0.834, "output": 2.501, "cache_read": 0.042}}
+{"seq": 498, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "thedrummer/cydonia-24b-v4.1", "kind": "added", "new": {"input": 0.3, "output": 0.5, "cache_read": 0.15}}
+{"seq": 499, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "thedrummer/skyfall-36b-v2", "kind": "added", "new": {"input": 0.55, "output": 0.8, "cache_read": 0.25}}
+{"seq": 500, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "thedrummer/unslopnemo-12b", "kind": "added", "new": {"input": 0.4, "output": 0.4, "cache_read": null}}
+{"seq": 501, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "thinkingmachines/inkling", "kind": "added", "new": {"input": 1, "output": 4.05, "cache_read": 0.17}}
+{"seq": 502, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "thinkingmachines/inkling-2-small", "kind": "added", "new": {"input": 0.3, "output": 1, "cache_read": 0.03}}
+{"seq": 503, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "thinkingmachines/inkling-small", "kind": "added", "new": {"input": 0.45, "output": 1.2, "cache_read": 0.1}}
+{"seq": 504, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "unbiased/pareto-26.10", "kind": "added", "new": {"input": 0.8, "output": 3.2, "cache_read": 0.03}}
+{"seq": 505, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "unbiased/pareto-26.10-preview", "kind": "added", "new": {"input": 0.8, "output": 3.2, "cache_read": 0.03}}
+{"seq": 506, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "unbiased/pareto-26.9", "kind": "added", "new": {"input": 2.5, "output": 7.5, "cache_read": 0.25}}
+{"seq": 507, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "undi95/remm-slerp-l2-13b", "kind": "added", "new": {"input": 0.3, "output": 0.5, "cache_read": 0.2}}
+{"seq": 508, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "upstage/solar-mini4", "kind": "added", "new": {"input": 0.05, "output": 0.2, "cache_read": 0.005}}
+{"seq": 509, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "upstage/solar-pro4", "kind": "added", "new": {"input": 0.15, "output": 0.6, "cache_read": 0.03}}
+{"seq": 510, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "writer/palmyra-x5", "kind": "added", "new": {"input": 0.6, "output": 6, "cache_read": null}}
+{"seq": 511, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "x-ai/grok-4.20", "kind": "added", "new": {"input": 1.25, "output": 2.5, "cache_read": 0.2}}
+{"seq": 512, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "x-ai/grok-4.20-multi-agent", "kind": "added", "new": {"input": 1.25, "output": 2.5, "cache_read": 0.2}}
+{"seq": 513, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "x-ai/grok-4.3", "kind": "added", "new": {"input": 1.25, "output": 2.5, "cache_read": 0.2}}
+{"seq": 514, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "x-ai/grok-4.5", "kind": "added", "new": {"input": 2, "output": 6, "cache_read": 0.3}}
+{"seq": 515, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "x-ai/grok-4.6", "kind": "added", "new": {"input": 2, "output": 6, "cache_read": 0.5}}
+{"seq": 516, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "x-ai/grok-4.7", "kind": "added", "new": {"input": 2, "output": 6, "cache_read": 0.5}}
+{"seq": 517, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "x-ai/grok-build-0.1", "kind": "added", "new": {"input": 1, "output": 2, "cache_read": 0.2}}
+{"seq": 518, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "xiaomi/mimo-v2.5", "kind": "added", "new": {"input": 0.4, "output": 2, "cache_read": 0.08}}
+{"seq": 519, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "xiaomi/mimo-v2.5-pro", "kind": "added", "new": {"input": 0.435, "output": 0.87, "cache_read": 0.0036}}
+{"seq": 520, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "xiaomi/mimo-v2.6-flash", "kind": "added", "new": {"input": 0.14, "output": 0.28, "cache_read": 0.0028}}
+{"seq": 521, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "xiaomi/mimo-v2.6-pro", "kind": "added", "new": {"input": 0.435, "output": 0.87, "cache_read": 0.0036}}
+{"seq": 522, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "xiaomi/mimo-v2.6-pro-ultraspeed", "kind": "added", "new": {"input": 4.35, "output": 8.7, "cache_read": 0.036}}
+{"seq": 523, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "z-ai/glm-4.5", "kind": "added", "new": {"input": 0.6, "output": 2.2, "cache_read": 0.11}}
+{"seq": 524, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "z-ai/glm-4.5-air", "kind": "added", "new": {"input": 0.13, "output": 0.85, "cache_read": 0.025}}
+{"seq": 525, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "z-ai/glm-4.5v", "kind": "added", "new": {"input": 0.6, "output": 1.8, "cache_read": 0.11}}
+{"seq": 526, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "z-ai/glm-4.6", "kind": "added", "new": {"input": 0.5, "output": 2, "cache_read": 0.1}}
+{"seq": 527, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "z-ai/glm-4.6v", "kind": "added", "new": {"input": 0.3, "output": 0.9, "cache_read": 0.055}}
+{"seq": 528, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "z-ai/glm-4.7", "kind": "added", "new": {"input": 0.4, "output": 1.75, "cache_read": 0.08}}
+{"seq": 529, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "z-ai/glm-4.7-flash", "kind": "added", "new": {"input": 0.0605, "output": 0.4, "cache_read": null}}
+{"seq": 530, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "z-ai/glm-5", "kind": "added", "new": {"input": 1, "output": 3.2, "cache_read": 0.2}}
+{"seq": 531, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "z-ai/glm-5-turbo", "kind": "added", "new": {"input": 1.2, "output": 4, "cache_read": 0.24}}
+{"seq": 532, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "z-ai/glm-5.1", "kind": "added", "new": {"input": 1.4, "output": 4.4, "cache_read": 0.26}}
+{"seq": 533, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "z-ai/glm-5.2", "kind": "added", "new": {"input": 0.007, "output": 6.8, "cache_read": 0.006}}
+{"seq": 534, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "z-ai/glm-5.3", "kind": "added", "new": {"input": 0.0699, "output": 1.4, "cache_read": 0.0689}}
+{"seq": 535, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "z-ai/glm-5.3-flash", "kind": "added", "new": {"input": 0.15, "output": 0.5, "cache_read": 0.03}}
+{"seq": 536, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "z-ai/glm-5.3-flashx", "kind": "added", "new": {"input": 0.37, "output": 1.25, "cache_read": 0.075}}
+{"seq": 537, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "z-ai/glm-5.3-flashx-legal", "kind": "added", "new": {"input": 0.37, "output": 1.25, "cache_read": 0.075}}
+{"seq": 538, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "z-ai/glm-5.3-prime", "kind": "added", "new": {"input": 1.68, "output": 5.28, "cache_read": 0.336}}
+{"seq": 539, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "z-ai/glm-5v-turbo", "kind": "added", "new": {"input": 1.2, "output": 4, "cache_read": 0.24}}
+{"seq": 540, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "~anthropic/claude-fable-latest", "kind": "added", "new": {"input": 8, "output": 40, "cache_read": 0.2}}
+{"seq": 541, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "~anthropic/claude-haiku-latest", "kind": "added", "new": {"input": 0.1, "output": 0.5, "cache_read": 0.01}}
+{"seq": 542, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "~anthropic/claude-opus-latest", "kind": "added", "new": {"input": 4, "output": 20, "cache_read": 0.2}}
+{"seq": 543, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "~anthropic/claude-sonnet-latest", "kind": "added", "new": {"input": 2, "output": 10, "cache_read": 0.1}}
+{"seq": 544, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "~deepseek/deepseek-flash-latest", "kind": "added", "new": {"input": 0.036, "output": 0.5, "cache_read": 0.01}}
+{"seq": 545, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "~deepseek/deepseek-pro-latest", "kind": "added", "new": {"input": 0.0999, "output": 8, "cache_read": 0.0999}}
+{"seq": 546, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "~deepseek/deepseek-v4-flash-latest", "kind": "added", "new": {"input": 0.0434, "output": 0.3, "cache_read": 0.035}}
+{"seq": 547, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "~google/gemini-flash-latest", "kind": "added", "new": {"input": 1.5, "output": 7.5, "cache_read": 0.075}}
+{"seq": 548, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "~google/gemini-pro-latest", "kind": "added", "new": {"input": 2, "output": 10, "cache_read": 0.1}}
+{"seq": 549, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "~moonshotai/kimi-latest", "kind": "added", "new": {"input": 0.1824, "output": 11.0055, "cache_read": 0.18}}
+{"seq": 550, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "~openai/gpt-astra-latest", "kind": "added", "new": {"input": 10, "output": 50, "cache_read": 1}}
+{"seq": 551, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "~openai/gpt-luna-latest", "kind": "added", "new": {"input": 0.1, "output": 0.5, "cache_read": 0.01}}
+{"seq": 552, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "~openai/gpt-mini-latest", "kind": "added", "new": {"input": 0.75, "output": 4.5, "cache_read": 0.075}}
+{"seq": 553, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "~openai/gpt-sol-latest", "kind": "added", "new": {"input": 2, "output": 10, "cache_read": 0.1}}
+{"seq": 554, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "~openai/gpt-terra-latest", "kind": "added", "new": {"input": 1, "output": 5, "cache_read": 0.05}}
+{"seq": 555, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "~unbiased/pareto-latest", "kind": "added", "new": {"input": 0.8, "output": 3.2, "cache_read": 0.03}}
+{"seq": 556, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "~x-ai/grok-latest", "kind": "added", "new": {"input": 2, "output": 6, "cache_read": 0.5}}
+{"seq": 557, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "~z-ai/glm-flash-latest", "kind": "added", "new": {"input": 0.0399, "output": 0.0784, "cache_read": 0.03}}
+{"seq": 558, "at": "2026-11-17T15:01:00.000Z", "provider": "openrouter", "model": "~z-ai/glm-latest", "kind": "added", "new": {"input": 0.0699, "output": 1.4, "cache_read": 0.0689}}
+{"seq": 559, "at": "2026-11-17T15:01:00.000Z", "provider": "perplexity", "model": "perplexity/sonar", "kind": "added", "new": {"input": 0.25, "output": 2.5, "cache_read": 0.0625}}
+{"seq": 560, "at": "2026-11-17T15:01:00.000Z", "provider": "perplexity", "model": "perplexity/glm-5.3", "kind": "added", "new": {"input": 1.4, "output": 4.4, "cache_read": 0.26}}
+{"seq": 561, "at": "2026-11-17T15:01:00.000Z", "provider": "perplexity", "model": "perplexity/glm-5.3-flash", "kind": "added", "new": {"input": 0.15, "output": 0.5, "cache_read": 0.03}}
+{"seq": 562, "at": "2026-11-17T15:01:00.000Z", "provider": "perplexity", "model": "perplexity/deepseek-v4-pro-0813", "kind": "added", "new": {"input": 1.32, "output": 3.96, "cache_read": 0.044}}
+{"seq": 563, "at": "2026-11-17T15:01:00.000Z", "provider": "perplexity", "model": "perplexity/kimi-k3", "kind": "added", "new": {"input": 3, "output": 15, "cache_read": 0.3}}
+{"seq": 564, "at": "2026-11-17T15:01:00.000Z", "provider": "perplexity", "model": "perplexity/nemotron-3.5-super-120b-a12b", "kind": "added", "new": {"input": 0.2, "output": 0.5, "cache_read": 0.04}}
+{"seq": 565, "at": "2026-11-18T02:03:49.000Z", "provider": "openai", "model": "gpt-6.2-astra", "kind": "added", "new": {"input": 8, "output": 40, "cache_read": 0.4}}
+{"seq": 566, "at": "2026-11-18T02:03:49.000Z", "provider": "openai", "model": "gpt-6.2-sol", "kind": "added", "new": {"input": 2, "output": 10, "cache_read": 0.1}}
+{"seq": 567, "at": "2026-11-18T02:03:49.000Z", "provider": "openai", "model": "gpt-6-rosalind", "kind": "changed", "field": "input", "old": 15, "new": 10, "change_pct": -33.33}
+{"seq": 568, "at": "2026-11-18T02:03:49.000Z", "provider": "openai", "model": "gpt-6-rosalind", "kind": "changed", "field": "output", "old": 75, "new": 50, "change_pct": -33.33}
+{"seq": 569, "at": "2026-11-18T02:03:49.000Z", "provider": "openai", "model": "gpt-6-rosalind", "kind": "changed", "field": "cache_read", "old": 1.5, "new": 1, "change_pct": -33.33}
+{"seq": 570, "at": "2026-11-18T02:03:49.000Z", "provider": "openai", "model": "gpt-6-rosalind", "kind": "changed", "field": "cache_write", "old": {"30m": 18.75, "12h": 37.5}, "new": {"30m": 12.5, "12h": 25}, "change_pct": null}
+{"seq": 571, "at": "2026-11-18T02:03:49.000Z", "provider": "openai", "model": "gpt-6-rosalind", "kind": "changed", "field": "long_context", "old": {"threshold_tokens": 272000, "applies_when": "input tokens over 272K (page: short context is up to 272K input tokens)", "input": 30, "output": 112.5, "cache_write": {"30m": 37.5, "12h": 75}, "cache_read": 3, "batch_input": null, "batch_output": null}, "new": {"threshold_tokens": 272000, "applies_when": "input tokens over 272K (page: short context is up to 272K input tokens)", "input": 20, "output": 75, "cache_write": {"30m": 25, "12h": 50}, "cache_read": 2, "batch_input": null, "batch_output": null}, "change_pct": null}
+{"seq": 572, "at": "2026-11-18T02:03:49.000Z", "provider": "openai", "model": "gpt-6.2-astra-law", "kind": "added", "new": {"input": 8, "output": 40, "cache_read": 0.4}}
+{"seq": 573, "at": "2026-11-18T02:03:49.000Z", "provider": "openai", "model": "gpt-6-astra-law", "kind": "changed", "field": "long_context", "old": null, "new": {"threshold_tokens": 272000, "applies_when": "input tokens over 272K (page: short context is up to 272K input tokens)", "input": 20, "output": 75, "cache_write": null, "cache_read": 2, "batch_input": null, "batch_output": null}, "change_pct": null}
+{"seq": 574, "at": "2026-11-18T02:03:49.000Z", "provider": "openrouter", "model": "deepseek/deepseek-v4.1-flash", "kind": "changed", "field": "input", "old": 0.3, "new": 0.051, "change_pct": -83}
+{"seq": 575, "at": "2026-11-18T02:03:49.000Z", "provider": "openrouter", "model": "deepseek/deepseek-v4.1-flash", "kind": "changed", "field": "output", "old": 1.2, "new": 0.567, "change_pct": -52.75}
+{"seq": 576, "at": "2026-11-18T02:03:49.000Z", "provider": "openrouter", "model": "deepseek/deepseek-v4.1-flash", "kind": "changed", "field": "cache_read", "old": 0.006, "new": 0.018, "change_pct": 200}
+{"seq": 577, "at": "2026-11-18T02:03:49.000Z", "provider": "openrouter", "model": "google/gemma-3-27b-it", "kind": "changed", "field": "output", "old": 0.35, "new": 0.45, "change_pct": 28.57}
+{"seq": 578, "at": "2026-11-18T02:03:49.000Z", "provider": "openrouter", "model": "google/gemma-4-26b-a4b-it", "kind": "changed", "field": "input", "old": 0.09, "new": 0.0765, "change_pct": -15}
+{"seq": 579, "at": "2026-11-18T02:03:49.000Z", "provider": "openrouter", "model": "google/gemma-4-26b-a4b-it", "kind": "changed", "field": "output", "old": 0.3, "new": 0.255, "change_pct": -15}
+{"seq": 580, "at": "2026-11-18T02:03:49.000Z", "provider": "openrouter", "model": "google/gemma-4-26b-a4b-it", "kind": "changed", "field": "cache_read", "old": 0.05, "new": 0.0425, "change_pct": -15}
+{"seq": 581, "at": "2026-11-18T02:03:49.000Z", "provider": "openrouter", "model": "mistralai/mistral-medium-3", "kind": "changed", "field": "input", "old": 0.4, "new": 0.44, "change_pct": 10}
+{"seq": 582, "at": "2026-11-18T02:03:49.000Z", "provider": "openrouter", "model": "mistralai/mistral-medium-3", "kind": "changed", "field": "output", "old": 2, "new": 2.2, "change_pct": 10}
+{"seq": 583, "at": "2026-11-18T02:03:49.000Z", "provider": "openrouter", "model": "mistralai/mistral-medium-3", "kind": "changed", "field": "cache_read", "old": 0.04, "new": 0.044, "change_pct": 10}
+{"seq": 584, "at": "2026-11-18T02:03:49.000Z", "provider": "openrouter", "model": "mistralai/mistral-medium-3.1", "kind": "changed", "field": "input", "old": 0.4, "new": 0.44, "change_pct": 10}
+{"seq": 585, "at": "2026-11-18T02:03:49.000Z", "provider": "openrouter", "model": "mistralai/mistral-medium-3.1", "kind": "changed", "field": "output", "old": 2, "new": 2.2, "change_pct": 10}
+{"seq": 586, "at": "2026-11-18T02:03:49.000Z", "provider": "openrouter", "model": "mistralai/mistral-medium-3.1", "kind": "changed", "field": "cache_read", "old": 0.04, "new": 0.044, "change_pct": 10}
+{"seq": 587, "at": "2026-11-18T02:03:49.000Z", "provider": "openrouter", "model": "mistralai/mistral-small-3.2-24b-instruct", "kind": "changed", "field": "input", "old": 0.1, "new": 0.075, "change_pct": -25}
+{"seq": 588, "at": "2026-11-18T02:03:49.000Z", "provider": "openrouter", "model": "mistralai/mistral-small-3.2-24b-instruct", "kind": "changed", "field": "output", "old": 0.3, "new": 0.2, "change_pct": -33.33}
+{"seq": 589, "at": "2026-11-18T02:03:49.000Z", "provider": "openrouter", "model": "mistralai/mistral-small-3.2-24b-instruct", "kind": "changed", "field": "cache_read", "old": 0.01, "new": null, "change_pct": null}
+{"seq": 590, "at": "2026-11-18T02:03:49.000Z", "provider": "openrouter", "model": "moonshotai/kimi-k2.7-code", "kind": "changed", "field": "cache_read", "old": 0.16, "new": 0.17, "change_pct": 6.25}
+{"seq": 591, "at": "2026-11-18T02:03:49.000Z", "provider": "openrouter", "model": "openai/gpt-6.2-astra", "kind": "added", "new": {"input": 8, "output": 40, "cache_read": 0.4}}
+{"seq": 592, "at": "2026-11-18T02:03:49.000Z", "provider": "openrouter", "model": "openai/gpt-6.2-astra-pro", "kind": "added", "new": {"input": 8, "output": 40, "cache_read": 0.4}}
+{"seq": 593, "at": "2026-11-18T02:03:49.000Z", "provider": "openrouter", "model": "openai/gpt-6.2-sol", "kind": "added", "new": {"input": 2, "output": 10, "cache_read": 0.1}}
+{"seq": 594, "at": "2026-11-18T02:03:49.000Z", "provider": "openrouter", "model": "openai/gpt-6.2-sol-pro", "kind": "added", "new": {"input": 2, "output": 10, "cache_read": 0.1}}
+{"seq": 595, "at": "2026-11-18T02:03:49.000Z", "provider": "openrouter", "model": "qwen/qwen3-next-80b-a3b-instruct", "kind": "changed", "field": "input", "old": 0.09, "new": 0.1, "change_pct": 11.11}
+{"seq": 596, "at": "2026-11-18T02:03:49.000Z", "provider": "openrouter", "model": "qwen/qwen3-next-80b-a3b-instruct", "kind": "changed", "field": "cache_read", "old": null, "new": 0.07, "change_pct": null}
+{"seq": 597, "at": "2026-11-18T02:03:49.000Z", "provider": "openrouter", "model": "qwen/qwen3.5-27b", "kind": "changed", "field": "input", "old": 0.26, "new": 0.3, "change_pct": 15.38}
+{"seq": 598, "at": "2026-11-18T02:03:49.000Z", "provider": "openrouter", "model": "qwen/qwen3.5-27b", "kind": "changed", "field": "output", "old": 2.6, "new": 2.4, "change_pct": -7.69}
+{"seq": 599, "at": "2026-11-18T02:03:49.000Z", "provider": "openrouter", "model": "qwen/qwen3.8-27b", "kind": "changed", "field": "input", "old": 0.15, "new": 0.06, "change_pct": -60}
+{"seq": 600, "at": "2026-11-18T02:03:49.000Z", "provider": "openrouter", "model": "qwen/qwen3.8-27b", "kind": "changed", "field": "output", "old": 1.875, "new": 2.2, "change_pct": 17.33}
+{"seq": 601, "at": "2026-11-18T02:03:49.000Z", "provider": "openrouter", "model": "qwen/qwen3.8-27b", "kind": "changed", "field": "cache_read", "old": 0.0375, "new": 0.059, "change_pct": 57.33}
+{"seq": 602, "at": "2026-11-18T02:03:49.000Z", "provider": "openrouter", "model": "z-ai/glm-4.6v", "kind": "changed", "field": "cache_read", "old": 0.055, "new": 0.05, "change_pct": -9.09}
+{"seq": 603, "at": "2026-11-18T02:03:49.000Z", "provider": "openrouter", "model": "~openai/gpt-astra-latest", "kind": "changed", "field": "input", "old": 10, "new": 8, "change_pct": -20}
+{"seq": 604, "at": "2026-11-18T02:03:49.000Z", "provider": "openrouter", "model": "~openai/gpt-astra-latest", "kind": "changed", "field": "output", "old": 50, "new": 40, "change_pct": -20}
+{"seq": 605, "at": "2026-11-18T02:03:49.000Z", "provider": "openrouter", "model": "~openai/gpt-astra-latest", "kind": "changed", "field": "cache_read", "old": 1, "new": 0.4, "change_pct": -60}
+{"seq": 606, "at": "2026-11-18T02:03:49.000Z", "provider": "openrouter", "model": "~openai/gpt-astra-latest", "kind": "changed", "field": "long_context", "old": {"threshold_tokens": 271999, "applies_when": "prompts of 272000 tokens or more (OpenRouter pricing.overrides min_prompt_tokens)", "input": 20, "output": 75, "cache_write": null, "cache_read": 2, "batch_input": null, "batch_output": null}, "new": {"threshold_tokens": 271999, "applies_when": "prompts of 272000 tokens or more (OpenRouter pricing.overrides min_prompt_tokens)", "input": 16, "output": 60, "cache_write": null, "cache_read": 0.8, "batch_input": null, "batch_output": null}, "change_pct": null}
+{"seq": 607, "at": "2026-11-18T16:20:51.000Z", "provider": "bedrock", "model": "anthropic.claude-fable-5", "kind": "added", "new": {"input": 11, "output": 55, "cache_read": 1.1}}
+{"seq": 608, "at": "2026-11-18T16:20:51.000Z", "provider": "bedrock", "model": "anthropic.claude-fable-5-1", "kind": "added", "new": {"input": 11, "output": 55, "cache_read": 0.275}}
+{"seq": 609, "at": "2026-11-18T16:20:51.000Z", "provider": "bedrock", "model": "anthropic.claude-fable-5-2", "kind": "added", "new": {"input": 8.8, "output": 44, "cache_read": 0.22}}
+{"seq": 610, "at": "2026-11-18T16:20:51.000Z", "provider": "bedrock", "model": "anthropic.claude-haiku-4-5-20251001-v1:0", "kind": "added", "new": {"input": 1.1, "output": 5.5, "cache_read": 0.11}}
+{"seq": 611, "at": "2026-11-18T16:20:51.000Z", "provider": "bedrock", "model": "anthropic.claude-haiku-5-5", "kind": "added", "new": {"input": 0.11, "output": 0.55, "cache_read": 0.011}}
+{"seq": 612, "at": "2026-11-18T16:20:51.000Z", "provider": "bedrock", "model": "anthropic.claude-opus-4-1-20250805-v1:0", "kind": "added", "new": {"input": 15, "output": 75, "cache_read": 1.5}}
+{"seq": 613, "at": "2026-11-18T16:20:51.000Z", "provider": "bedrock", "model": "anthropic.claude-opus-4-5-20251101-v1:0", "kind": "added", "new": {"input": 5.5, "output": 27.5, "cache_read": 0.55}}
+{"seq": 614, "at": "2026-11-18T16:20:51.000Z", "provider": "bedrock", "model": "anthropic.claude-opus-4-6-v1", "kind": "added", "new": {"input": 5.5, "output": 27.5, "cache_read": 0.55}}
+{"seq": 615, "at": "2026-11-18T16:20:51.000Z", "provider": "bedrock", "model": "anthropic.claude-opus-4-7", "kind": "added", "new": {"input": 5.5, "output": 27.5, "cache_read": 0.55}}
+{"seq": 616, "at": "2026-11-18T16:20:51.000Z", "provider": "bedrock", "model": "anthropic.claude-opus-4-8", "kind": "added", "new": {"input": 5.5, "output": 27.5, "cache_read": 0.55}}
+{"seq": 617, "at": "2026-11-18T16:20:51.000Z", "provider": "bedrock", "model": "anthropic.claude-opus-5", "kind": "added", "new": {"input": 5.5, "output": 27.5, "cache_read": 0.55}}
+{"seq": 618, "at": "2026-11-18T16:20:51.000Z", "provider": "bedrock", "model": "anthropic.claude-opus-5-5", "kind": "added", "new": {"input": 4.4, "output": 22, "cache_read": 0.22}}
+{"seq": 619, "at": "2026-11-18T16:20:51.000Z", "provider": "bedrock", "model": "anthropic.claude-sonnet-4-20250514-v1:0", "kind": "added", "new": {"input": 3, "output": 15, "cache_read": 0.3}}
+{"seq": 620, "at": "2026-11-18T16:20:51.000Z", "provider": "bedrock", "model": "anthropic.claude-sonnet-4-5-20250929-v1:0", "kind": "added", "new": {"input": 3.3, "output": 16.5, "cache_read": 0.33}}
+{"seq": 621, "at": "2026-11-18T16:20:51.000Z", "provider": "bedrock", "model": "anthropic.claude-sonnet-4-6", "kind": "added", "new": {"input": 3.3, "output": 16.5, "cache_read": 0.33}}
+{"seq": 622, "at": "2026-11-18T16:20:51.000Z", "provider": "bedrock", "model": "anthropic.claude-sonnet-5", "kind": "added", "new": {"input": 2.2, "output": 11, "cache_read": 0.22}}
+{"seq": 623, "at": "2026-11-18T16:20:51.000Z", "provider": "bedrock", "model": "anthropic.claude-sonnet-5-5", "kind": "added", "new": {"input": 2.2, "output": 11, "cache_read": 0.11}}
+{"seq": 624, "at": "2026-11-18T16:20:51.000Z", "provider": "bedrock", "model": "global.anthropic.claude-fable-5", "kind": "added", "new": {"input": 10, "output": 50, "cache_read": 1}}
+{"seq": 625, "at": "2026-11-18T16:20:51.000Z", "provider": "bedrock", "model": "global.anthropic.claude-fable-5-1", "kind": "added", "new": {"input": 10, "output": 50, "cache_read": 0.25}}
+{"seq": 626, "at": "2026-11-18T16:20:51.000Z", "provider": "bedrock", "model": "global.anthropic.claude-fable-5-2", "kind": "added", "new": {"input": 8, "output": 40, "cache_read": 0.2}}
+{"seq": 627, "at": "2026-11-18T16:20:51.000Z", "provider": "bedrock", "model": "global.anthropic.claude-haiku-4-5-20251001-v1:0", "kind": "added", "new": {"input": 1, "output": 5, "cache_read": 0.1}}
+{"seq": 628, "at": "2026-11-18T16:20:51.000Z", "provider": "bedrock", "model": "global.anthropic.claude-haiku-5-5", "kind": "added", "new": {"input": 0.1, "output": 0.5, "cache_read": 0.01}}
+{"seq": 629, "at": "2026-11-18T16:20:51.000Z", "provider": "bedrock", "model": "global.anthropic.claude-opus-4-5-20251101-v1:0", "kind": "added", "new": {"input": 5, "output": 25, "cache_read": 0.5}}
+{"seq": 630, "at": "2026-11-18T16:20:51.000Z", "provider": "bedrock", "model": "global.anthropic.claude-opus-4-6-v1", "kind": "added", "new": {"input": 5, "output": 25, "cache_read": 0.5}}
+{"seq": 631, "at": "2026-11-18T16:20:51.000Z", "provider": "bedrock", "model": "global.anthropic.claude-opus-4-7", "kind": "added", "new": {"input": 5, "output": 25, "cache_read": 0.5}}
+{"seq": 632, "at": "2026-11-18T16:20:51.000Z", "provider": "bedrock", "model": "global.anthropic.claude-opus-4-8", "kind": "added", "new": {"input": 5, "output": 25, "cache_read": 0.5}}
+{"seq": 633, "at": "2026-11-18T16:20:51.000Z", "provider": "bedrock", "model": "global.anthropic.claude-opus-5", "kind": "added", "new": {"input": 5, "output": 25, "cache_read": 0.5}}
+{"seq": 634, "at": "2026-11-18T16:20:51.000Z", "provider": "bedrock", "model": "global.anthropic.claude-opus-5-5", "kind": "added", "new": {"input": 4, "output": 20, "cache_read": 0.2}}
+{"seq": 635, "at": "2026-11-18T16:20:51.000Z", "provider": "bedrock", "model": "global.anthropic.claude-sonnet-4-20250514-v1:0", "kind": "added", "new": {"input": 3, "output": 15, "cache_read": 0.3}}
+{"seq": 636, "at": "2026-11-18T16:20:51.000Z", "provider": "bedrock", "model": "global.anthropic.claude-sonnet-4-5-20250929-v1:0", "kind": "added", "new": {"input": 3, "output": 15, "cache_read": 0.3}}
+{"seq": 637, "at": "2026-11-18T16:20:51.000Z", "provider": "bedrock", "model": "global.anthropic.claude-sonnet-4-6", "kind": "added", "new": {"input": 3, "output": 15, "cache_read": 0.3}}
+{"seq": 638, "at": "2026-11-18T16:20:51.000Z", "provider": "bedrock", "model": "global.anthropic.claude-sonnet-5", "kind": "added", "new": {"input": 2, "output": 10, "cache_read": 0.2}}
+{"seq": 639, "at": "2026-11-18T16:20:51.000Z", "provider": "bedrock", "model": "global.anthropic.claude-sonnet-5-5", "kind": "added", "new": {"input": 2, "output": 10, "cache_read": 0.1}}
+{"seq": 640, "at": "2026-11-18T16:20:51.000Z", "provider": "openrouter", "model": "deepseek/deepseek-r1-0528", "kind": "changed", "field": "input", "old": 0.5, "new": 0.571, "change_pct": 14.2}
+{"seq": 641, "at": "2026-11-18T16:20:51.000Z", "provider": "openrouter", "model": "deepseek/deepseek-r1-0528", "kind": "changed", "field": "output", "old": 2.15, "new": 2.286, "change_pct": 6.33}
+{"seq": 642, "at": "2026-11-18T16:20:51.000Z", "provider": "openrouter", "model": "deepseek/deepseek-r1-0528", "kind": "changed", "field": "cache_read", "old": 0.35, "new": null, "change_pct": null}
+{"seq": 643, "at": "2026-11-18T16:20:51.000Z", "provider": "openrouter", "model": "deepseek/deepseek-v4.1-flash", "kind": "changed", "field": "input", "old": 0.051, "new": 0.0507, "change_pct": -0.59}
+{"seq": 644, "at": "2026-11-18T16:20:51.000Z", "provider": "openrouter", "model": "deepseek/deepseek-v4.1-flash", "kind": "changed", "field": "output", "old": 0.567, "new": 0.2028, "change_pct": -64.23}
+{"seq": 645, "at": "2026-11-18T16:20:51.000Z", "provider": "openrouter", "model": "deepseek/deepseek-v4.1-flash", "kind": "changed", "field": "cache_read", "old": 0.018, "new": 0.001014, "change_pct": -94.37}
+{"seq": 646, "at": "2026-11-18T16:20:51.000Z", "provider": "openrouter", "model": "google/gemma-4-26b-a4b-it", "kind": "changed", "field": "input", "old": 0.0765, "new": 0.09, "change_pct": 17.65}
+{"seq": 647, "at": "2026-11-18T16:20:51.000Z", "provider": "openrouter", "model": "google/gemma-4-26b-a4b-it", "kind": "changed", "field": "output", "old": 0.255, "new": 0.3, "change_pct": 17.65}
+{"seq": 648, "at": "2026-11-18T16:20:51.000Z", "provider": "openrouter", "model": "google/gemma-4-26b-a4b-it", "kind": "changed", "field": "cache_read", "old": 0.0425, "new": 0.05, "change_pct": 17.65}
+{"seq": 649, "at": "2026-11-18T16:20:51.000Z", "provider": "openrouter", "model": "minimax/minimax-m3.1-flash", "kind": "changed", "field": "input", "old": 0.15, "new": 0.075, "change_pct": -50}
+{"seq": 650, "at": "2026-11-18T16:20:51.000Z", "provider": "openrouter", "model": "minimax/minimax-m3.1-flash", "kind": "changed", "field": "output", "old": 0.6, "new": 0.3, "change_pct": -50}
+{"seq": 651, "at": "2026-11-18T16:20:51.000Z", "provider": "openrouter", "model": "minimax/minimax-m3.1-flash", "kind": "changed", "field": "cache_read", "old": 0.015, "new": 0.0075, "change_pct": -50}
+{"seq": 652, "at": "2026-11-18T16:20:51.000Z", "provider": "openrouter", "model": "moonshotai/kimi-k2.7-code", "kind": "changed", "field": "input", "old": 0.7, "new": 0.6, "change_pct": -14.29}
+{"seq": 653, "at": "2026-11-18T16:20:51.000Z", "provider": "openrouter", "model": "moonshotai/kimi-k2.7-code", "kind": "changed", "field": "cache_read", "old": 0.17, "new": 0.18, "change_pct": 5.88}
+{"seq": 654, "at": "2026-11-18T16:20:51.000Z", "provider": "openrouter", "model": "tencent/hy3", "kind": "changed", "field": "input", "old": 0.132, "new": 0.0825, "change_pct": -37.5}
+{"seq": 655, "at": "2026-11-18T16:20:51.000Z", "provider": "openrouter", "model": "tencent/hy3", "kind": "changed", "field": "output", "old": 0.528, "new": 0.33, "change_pct": -37.5}
+{"seq": 656, "at": "2026-11-18T16:20:51.000Z", "provider": "openrouter", "model": "tencent/hy3", "kind": "changed", "field": "cache_read", "old": 0.033, "new": 0.020625, "change_pct": -37.5}
+{"seq": 657, "at": "2026-11-18T16:20:51.000Z", "provider": "openrouter", "model": "tencent/hy4-preview", "kind": "changed", "field": "input", "old": 0.834, "new": 0.7506, "change_pct": -10}
+{"seq": 658, "at": "2026-11-18T16:20:51.000Z", "provider": "openrouter", "model": "tencent/hy4-preview", "kind": "changed", "field": "output", "old": 2.501, "new": 2.2509, "change_pct": -10}
+{"seq": 659, "at": "2026-11-18T16:20:51.000Z", "provider": "openrouter", "model": "tencent/hy4-preview", "kind": "changed", "field": "cache_read", "old": 0.042, "new": 0.0378, "change_pct": -10}
+{"seq": 660, "at": "2026-11-18T16:20:51.000Z", "provider": "openrouter", "model": "xiaomi/mimo-v2.5-pro", "kind": "changed", "field": "input", "old": 0.435, "new": 0.48, "change_pct": 10.34}
+{"seq": 661, "at": "2026-11-18T16:20:51.000Z", "provider": "openrouter", "model": "xiaomi/mimo-v2.5-pro", "kind": "changed", "field": "output", "old": 0.87, "new": 1.8, "change_pct": 106.9}
+{"seq": 662, "at": "2026-11-18T16:20:51.000Z", "provider": "openrouter", "model": "xiaomi/mimo-v2.5-pro", "kind": "changed", "field": "cache_read", "old": 0.0036, "new": 0.096, "change_pct": 2566.67}

@@ -1,0 +1,112 @@
+provider,model,tier,rule
+anthropic,claude-3-5-haiku-20241022,small,Anthropic Haiku line
+anthropic,claude-fable-5,flagship,Anthropic Fable and Opus lines
+anthropic,claude-fable-5-1,flagship,Anthropic Fable and Opus lines
+anthropic,claude-fable-5-2,flagship,Anthropic Fable and Opus lines
+anthropic,claude-haiku-4-5,small,Anthropic Haiku line
+anthropic,claude-haiku-5-5,small,Anthropic Haiku line
+anthropic,claude-opus-4-1-20250805,flagship,Anthropic Fable and Opus lines
+anthropic,claude-opus-4-20250514,flagship,Anthropic Fable and Opus lines
+anthropic,claude-opus-4-5,flagship,Anthropic Fable and Opus lines
+anthropic,claude-opus-4-6,flagship,Anthropic Fable and Opus lines
+anthropic,claude-opus-4-7,flagship,Anthropic Fable and Opus lines
+anthropic,claude-opus-4-8,flagship,Anthropic Fable and Opus lines
+anthropic,claude-opus-5,flagship,Anthropic Fable and Opus lines
+anthropic,claude-opus-5-5,flagship,Anthropic Fable and Opus lines
+anthropic,claude-sonnet-4-20250514,mid,Anthropic Sonnet line
+anthropic,claude-sonnet-4-5-20250929,mid,Anthropic Sonnet line
+anthropic,claude-sonnet-4-6,mid,Anthropic Sonnet line
+anthropic,claude-sonnet-5,mid,Anthropic Sonnet line
+anthropic,claude-sonnet-5-5,mid,Anthropic Sonnet line
+cohere,command-r-plus-08-2024,flagship,Cohere Command R+
+deepseek,deepseek-flash,small,DeepSeek Flash
+deepseek,deepseek-v4-pro,flagship,DeepSeek V4 Pro
+google,gemini-2.5-flash,small,Gemini Flash and Flash-Lite
+google,gemini-2.5-flash-lite,small,Gemini Flash and Flash-Lite
+google,gemini-2.5-pro,flagship,Gemini Pro and Gemini 4 Carbon/Argon
+google,gemini-3-flash-preview,small,Gemini Flash and Flash-Lite
+google,gemini-3.1-flash-lite,small,Gemini Flash and Flash-Lite
+google,gemini-3.1-pro-preview,flagship,Gemini Pro and Gemini 4 Carbon/Argon
+google,gemini-3.5-flash-lite,small,Gemini Flash and Flash-Lite
+google,gemini-3.6-flash,small,Gemini Flash and Flash-Lite
+google,gemini-3.8-flash,small,Gemini Flash and Flash-Lite
+google,gemini-4-argon,flagship,Gemini Pro and Gemini 4 Carbon/Argon
+google,gemini-4-carbon,flagship,Gemini Pro and Gemini 4 Carbon/Argon
+google,gemini-4-hydrogen,mid,Gemini 4 Hydrogen
+mistral,codestral-2508,excluded,"domain or task specialist variant, or a moving alias"
+mistral,codestral-embed-2505,excluded,embedding model (no output price)
+mistral,deepseek-v4-1-flash-1017,excluded,third-party model resold by the provider
+mistral,ministral-14b-2512,small,Mistral Small and Ministral
+mistral,ministral-3b-2512,small,Mistral Small and Ministral
+mistral,ministral-8b-2512,small,Mistral Small and Ministral
+mistral,mistral-embed-2312,excluded,embedding model (no output price)
+mistral,mistral-large-4,flagship,Mistral Large
+mistral,mistral-small-2603,small,Mistral Small and Ministral
+mistral,zai-glm-5-3,excluded,third-party model resold by the provider
+mistral,zai-glm-5-3-flash,excluded,third-party model resold by the provider
+openai,chat-latest,excluded,"domain or task specialist variant, or a moving alias"
+openai,gpt-3.5-turbo,small,"OpenAI small line (Luna, mini, nano, GPT-3.5)"
+openai,gpt-3.5-turbo-0125,small,"OpenAI small line (Luna, mini, nano, GPT-3.5)"
+openai,gpt-4-0613,flagship,"OpenAI top line of its generation (Astra, Pro, o1/o3-pro, GPT-4, GPT-5.5, GPT-5.6 Sol)"
+openai,gpt-4-turbo-2024-04-09,flagship,"OpenAI top line of its generation (Astra, Pro, o1/o3-pro, GPT-4, GPT-5.5, GPT-5.6 Sol)"
+openai,gpt-4.1,mid,"OpenAI general line below the top (Sol, Terra, GPT-5.x base, GPT-4.1, GPT-4o, o3)"
+openai,gpt-4.1-mini,small,"OpenAI small line (Luna, mini, nano, GPT-3.5)"
+openai,gpt-4.1-nano,small,"OpenAI small line (Luna, mini, nano, GPT-3.5)"
+openai,gpt-4o,mid,"OpenAI general line below the top (Sol, Terra, GPT-5.x base, GPT-4.1, GPT-4o, o3)"
+openai,gpt-4o-2024-05-13,mid,"OpenAI general line below the top (Sol, Terra, GPT-5.x base, GPT-4.1, GPT-4o, o3)"
+openai,gpt-4o-mini,small,"OpenAI small line (Luna, mini, nano, GPT-3.5)"
+openai,gpt-5,mid,"OpenAI general line below the top (Sol, Terra, GPT-5.x base, GPT-4.1, GPT-4o, o3)"
+openai,gpt-5-mini,small,"OpenAI small line (Luna, mini, nano, GPT-3.5)"
+openai,gpt-5-nano,small,"OpenAI small line (Luna, mini, nano, GPT-3.5)"
+openai,gpt-5-pro,flagship,"OpenAI top line of its generation (Astra, Pro, o1/o3-pro, GPT-4, GPT-5.5, GPT-5.6 Sol)"
+openai,gpt-5-search-api,excluded,"domain or task specialist variant, or a moving alias"
+openai,gpt-5.1,mid,"OpenAI general line below the top (Sol, Terra, GPT-5.x base, GPT-4.1, GPT-4o, o3)"
+openai,gpt-5.2,mid,"OpenAI general line below the top (Sol, Terra, GPT-5.x base, GPT-4.1, GPT-4o, o3)"
+openai,gpt-5.2-pro,flagship,"OpenAI top line of its generation (Astra, Pro, o1/o3-pro, GPT-4, GPT-5.5, GPT-5.6 Sol)"
+openai,gpt-5.3-codex,excluded,"domain or task specialist variant, or a moving alias"
+openai,gpt-5.4,mid,"OpenAI general line below the top (Sol, Terra, GPT-5.x base, GPT-4.1, GPT-4o, o3)"
+openai,gpt-5.4-mini,small,"OpenAI small line (Luna, mini, nano, GPT-3.5)"
+openai,gpt-5.4-nano,small,"OpenAI small line (Luna, mini, nano, GPT-3.5)"
+openai,gpt-5.4-pro,flagship,"OpenAI top line of its generation (Astra, Pro, o1/o3-pro, GPT-4, GPT-5.5, GPT-5.6 Sol)"
+openai,gpt-5.5,flagship,"OpenAI top line of its generation (Astra, Pro, o1/o3-pro, GPT-4, GPT-5.5, GPT-5.6 Sol)"
+openai,gpt-5.5-cyber,excluded,"domain or task specialist variant, or a moving alias"
+openai,gpt-5.5-cyber-preview,excluded,"domain or task specialist variant, or a moving alias"
+openai,gpt-5.5-pro,flagship,"OpenAI top line of its generation (Astra, Pro, o1/o3-pro, GPT-4, GPT-5.5, GPT-5.6 Sol)"
+openai,gpt-5.6-cyber,excluded,"domain or task specialist variant, or a moving alias"
+openai,gpt-5.6-luna,small,"OpenAI small line (Luna, mini, nano, GPT-3.5)"
+openai,gpt-5.6-sol,flagship,"OpenAI top line of its generation (Astra, Pro, o1/o3-pro, GPT-4, GPT-5.5, GPT-5.6 Sol)"
+openai,gpt-5.6-terra,mid,"OpenAI general line below the top (Sol, Terra, GPT-5.x base, GPT-4.1, GPT-4o, o3)"
+openai,gpt-6-astra,flagship,"OpenAI top line of its generation (Astra, Pro, o1/o3-pro, GPT-4, GPT-5.5, GPT-5.6 Sol)"
+openai,gpt-6-astra-healthcare,excluded,"domain or task specialist variant, or a moving alias"
+openai,gpt-6-astra-law,excluded,"domain or task specialist variant, or a moving alias"
+openai,gpt-6-cyber,excluded,"domain or task specialist variant, or a moving alias"
+openai,gpt-6-luna,small,"OpenAI small line (Luna, mini, nano, GPT-3.5)"
+openai,gpt-6-rosalind,excluded,"domain or task specialist variant, or a moving alias"
+openai,gpt-6-sol,mid,"OpenAI general line below the top (Sol, Terra, GPT-5.x base, GPT-4.1, GPT-4o, o3)"
+openai,gpt-6.1-sol,mid,"OpenAI general line below the top (Sol, Terra, GPT-5.x base, GPT-4.1, GPT-4o, o3)"
+openai,gpt-6.1-sol-healthcare,excluded,"domain or task specialist variant, or a moving alias"
+openai,gpt-6.1-terra,mid,"OpenAI general line below the top (Sol, Terra, GPT-5.x base, GPT-4.1, GPT-4o, o3)"
+openai,gpt-6.2-astra,flagship,"OpenAI top line of its generation (Astra, Pro, o1/o3-pro, GPT-4, GPT-5.5, GPT-5.6 Sol)"
+openai,gpt-6.2-astra-healthcare,excluded,"domain or task specialist variant, or a moving alias"
+openai,gpt-6.2-astra-law,excluded,"domain or task specialist variant, or a moving alias"
+openai,gpt-6.2-sol,mid,"OpenAI general line below the top (Sol, Terra, GPT-5.x base, GPT-4.1, GPT-4o, o3)"
+openai,gpt-6.2-sol-healthcare,excluded,"domain or task specialist variant, or a moving alias"
+openai,gpt-rosalind-discovery,excluded,"domain or task specialist variant, or a moving alias"
+openai,gpt-rosalind-research,excluded,"domain or task specialist variant, or a moving alias"
+openai,o1,flagship,"OpenAI top line of its generation (Astra, Pro, o1/o3-pro, GPT-4, GPT-5.5, GPT-5.6 Sol)"
+openai,o1-pro,flagship,"OpenAI top line of its generation (Astra, Pro, o1/o3-pro, GPT-4, GPT-5.5, GPT-5.6 Sol)"
+openai,o3,mid,"OpenAI general line below the top (Sol, Terra, GPT-5.x base, GPT-4.1, GPT-4o, o3)"
+openai,o3-mini,small,"OpenAI small line (Luna, mini, nano, GPT-3.5)"
+openai,o3-pro,flagship,"OpenAI top line of its generation (Astra, Pro, o1/o3-pro, GPT-4, GPT-5.5, GPT-5.6 Sol)"
+openai,o4-mini,small,"OpenAI small line (Luna, mini, nano, GPT-3.5)"
+openai,text-embedding-3-large,excluded,embedding model (no output price)
+openai,text-embedding-3-small,excluded,embedding model (no output price)
+openai,text-embedding-ada-002,excluded,embedding model (no output price)
+xai,grok-4.20-0309-non-reasoning,flagship,Grok 4 line (xAI's only general line)
+xai,grok-4.20-0309-reasoning,flagship,Grok 4 line (xAI's only general line)
+xai,grok-4.20-multi-agent-0309,flagship,Grok 4 line (xAI's only general line)
+xai,grok-4.3,flagship,Grok 4 line (xAI's only general line)
+xai,grok-4.5,flagship,Grok 4 line (xAI's only general line)
+xai,grok-4.6,flagship,Grok 4 line (xAI's only general line)
+xai,grok-4.7,flagship,Grok 4 line (xAI's only general line)
+xai,grok-build-0.1,excluded,"domain or task specialist variant, or a moving alias"
