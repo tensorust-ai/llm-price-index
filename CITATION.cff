@@ -4,6 +4,11 @@ type: dataset
 title: "LLM API Price Index: versioned LLM API price history and a monthly matched-model price index by capability tier"
 authors:
   - name: "Tensorust LLC"
+doi: "10.5281/zenodo.25210718"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25210718"
+    description: "Concept DOI on Zenodo: resolves to the latest version; each release also has its own version DOI."
 repository-code: "https://github.com/tensorust-ai/llm-price-index"
 url: "https://github.com/tensorust-ai/llm-price-index/releases/latest"
 license: CC-BY-4.0
