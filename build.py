@@ -49,7 +49,7 @@ def main():
     nchanges = 0
     with open(DATA / "changes.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f, lineterminator="\n")
-        w.writerow(["seq", "at", "provider", "model", "kind", "field", "old", "new", "change_pct"], lineterminator="\n")
+        w.writerow(["seq", "at", "provider", "model", "kind", "field", "old", "new", "change_pct"])
         for p in sorted(glob.glob(str(ROOT / "raw" / "pro" / "changes_to_*.jsonl")))[-1:]:  # each file holds the whole log to its date
             for line in open(p, encoding="utf-8"):
                 e = json.loads(line); nchanges += 1
